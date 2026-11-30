@@ -4,6 +4,10 @@ import { Footer } from './components/Footer';
 import { HomePage } from './pages/HomePage';
 import { AboutPage } from './pages/AboutPage';
 import { DepartmentsPage } from './pages/DepartmentsPage';
+import { AuxiliariesPage } from './pages/AuxiliariesPage';
+import { ProfessionalBodiesPage } from './pages/ProfessionalBodiesPage';
+import { professionalChapters } from './data/professionalBodies';
+import { auxiliaries } from './data/auxiliaries';
 import { FacultyPage } from './pages/FacultyPage';
 import { StudentLifePage } from './pages/StudentLifePage';
 import { ClubsSocietiesPage } from './pages/ClubsSocietiesPage';
@@ -134,6 +138,12 @@ export function App() {
 
       {/* Main Page Content Body */}
       <main className="flex-1">
+        {(currentPage === 'professional-bodies' || currentPage === 'professional-iei' || professionalChapters.some(chapter => chapter.page === currentPage)) && (
+          <ProfessionalBodiesPage page={currentPage} onNavigate={navigateTo} />
+        )}
+        {(currentPage === 'auxiliaries' || auxiliaries.some(entry => entry.page === currentPage)) && (
+          <AuxiliariesPage page={currentPage} onNavigate={navigateTo} />
+        )}
         {currentPage === 'home' && (
           <HomePage
             subSection={subParam}

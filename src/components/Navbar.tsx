@@ -4,6 +4,8 @@ import {
   GraduationCap, Building2, BookOpen, Award, ShieldCheck,
   ChevronRight, ChevronLeft, LogIn
 } from 'lucide-react';
+import { auxiliaries } from '../data/auxiliaries';
+import { professionalChapters, professionalFamilies } from '../data/professionalBodies';
 
 const FACILITIES_GRID_PAIRS = [
   {
@@ -179,31 +181,22 @@ export const Navbar: React.FC<Props> = ({
         },
         {
           label: 'Auxiliaries',
-          page: 'facilities',
+          page: 'auxiliaries',
           desc: 'Academic & campus support units',
           badge: 'Services',
-          subDropdown: [
-            { label: 'Central Digital Library', page: 'central-library', badge: 'Library', desc: '42,000+ volumes & e-journals' },
-            { label: 'Physical Education & Sports', page: 'sports-arena', badge: 'Sports', desc: 'Turf grounds, gym & floodlit courts' },
-            { label: 'Career Guidance & Placement', page: 'career-guidance', badge: 'PAT', desc: 'Placement & aptitude training' },
-            { label: 'Campus Hostels & Dining', page: 'campus-hostels', badge: 'Hostel', desc: 'Separate modern residences' },
-            { label: 'College Bus Fleet Network', page: 'bus-fleet', badge: 'Transit', desc: '25+ routes across 3 districts' },
-            { label: 'Health Care & Counseling Cell', page: 'facilities', section: 'support', badge: 'Wellness', desc: 'Medical clinic & psychological counselor' },
-          ]
+          subDropdown: auxiliaries.map(({ label, page, desc }) => ({ label, page, desc })),
         },
         {
           label: 'Professional Bodies',
-          page: 'clubs-societies',
+          page: 'professional-bodies',
           desc: 'National & international student chapters',
           badge: 'Chapters',
-          subDropdown: [
-            { label: 'IEEE Student Branch', page: 'clubs-societies', section: 'ieee', badge: 'IEEE', desc: 'Computer Society, PES & WiE Chapters' },
-            { label: 'ISTE Chapter', page: 'clubs-societies', section: 'iste', badge: 'ISTE', desc: 'Indian Society for Technical Education' },
-            { label: 'CSI Student Chapter', page: 'clubs-societies', section: 'csi', badge: 'CSI', desc: 'Computer Society of India student branch' },
-            { label: 'IEI Students\' Chapter', page: 'clubs-societies', section: 'iei', badge: 'IEI', desc: 'Institution of Engineers (India)' },
-            { label: 'SAEINDIA Collegiate Club', page: 'clubs-societies', section: 'sae', badge: 'SAE', desc: 'Team Jyothi Racing & BAJA design' },
-            { label: 'ACM Student Chapter', page: 'clubs-societies', section: 'acm', badge: 'ACM', desc: 'Association for Computing Machinery' },
-          ]
+          subDropdown: professionalFamilies.flatMap(family => [
+            family,
+            ...professionalChapters
+              .filter(chapter => chapter.family === family.label && chapter.page !== family.page)
+              .map(({ label, page, discipline, family: badge }) => ({ label, page, desc: discipline, badge })),
+          ]),
         },
       ]
     },
@@ -694,7 +687,7 @@ export const Navbar: React.FC<Props> = ({
                             {item.dropdown?.map((sub, idx) => {
                               const hasSub = 'subDropdown' in sub && Boolean((sub as any).subDropdown?.length);
                               const subItems = hasSub ? (sub as any).subDropdown : null;
-                              const isHoverOnly = hasSub || sub.label === 'Career Guidance Cell';
+                              const isHoverOnly = (hasSub && sub.page !== 'auxiliaries' && sub.page !== 'professional-bodies') || sub.label === 'Career Guidance Cell';
                               const flyoutToLeft = item.id === 'facilities' || item.id === 'placements' || item.id === 'admissions';
 
                               return (
@@ -747,7 +740,7 @@ export const Navbar: React.FC<Props> = ({
                                   {/* Desktop Sub Dropdown Flyout */}
                                   {hasSub && (
                                     <div
-                                      className={`hidden group-hover/sub:block absolute top-0 z-60 animate-fade-in ${
+                                      className={`hidden group-hover/sub:block group-focus-within/sub:block absolute top-0 z-60 animate-fade-in ${
                                         flyoutToLeft ? 'right-full pr-2' : 'left-full pl-2'
                                       } ${sub.label === 'Courses' ? 'w-88 sm:w-96' : 'w-72 sm:w-80'}`}
                                     >
@@ -772,7 +765,7 @@ export const Navbar: React.FC<Props> = ({
                                           )}
                                         </div>
 
-                                        <div className="space-y-1">
+                                        <div className={(sub.page === 'auxiliaries' || sub.page === 'professional-bodies') ? 'max-h-[60vh] space-y-1 overflow-y-auto' : 'space-y-1'}>
                                           {subItems.map((nested: any, nIdx: number) => (
                                             <button
                                               key={nIdx}
@@ -979,6 +972,15 @@ export const Navbar: React.FC<Props> = ({
                                         </span>
                                       )}
                                     </div>
+                                    {(sub.page === 'auxiliaries' || sub.page === 'professional-bodies') && (
+                                      <button
+                                        type="button"
+                                        onClick={() => handleNavClick(sub.page)}
+                                        className="w-full rounded px-2 py-1.5 text-left text-xs font-semibold text-jyothi-purple-900 hover:bg-white"
+                                      >
+                                        {sub.label} overview
+                                      </button>
+                                    )}
                                     {subItems.map((nested: any, nI: number) => (
                                       <button
                                         key={nI}

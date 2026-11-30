@@ -1,0 +1,2583 @@
+[
+  {
+    "source": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/professionalBodies/IEEE",
+    "about": [
+      "IEEE is a non profit professional association with more than 3,67,000 members including 73,000 students in over 150 countries. The global organization helps and supports development and application of technology and science around the world for the benefit of the humanity, the individual and the professional IEEE serves as a major publisher of scientific journals and as a conference organizer. It is also a leading developer of industrial standards in broad range of disciplines including electric power, and energy, biomedical technology and health care, information technology, information assurance, telecommunications and nano technology. IEEE develops and participates in educational activities such as accreditation of electrical engineering programmes in institutions of higher learning.",
+      "A unit of IEEE functions in our college and our members take active part in its programmes. HUB level and National level programmes are organized in the college. WIE (Wowen in Engineering), an affinity group of IEEE is also very active in the campes."
+    ],
+    "mission": [
+      "To create technically competent and ethically conscious graduates in the field of Computer Science and Engineering by encouraging holistic learning and excellence. To prepare students for careers in Industry, Academia and the Government. To instill Entrepreneurial Orientation and research motivation among the students of the department. To emerge as a leader in education in the region by encouraging teaching, learning, industry and societal connect."
+    ],
+    "vision": [
+      "Creating eminent and ethical leaders in the domain of Computational Sciences through quality professional education with a focus on holistic learning and excellence."
+    ],
+    "team": [
+      {
+        "name": "Ane Maria Johny",
+        "role": "Chair ? CSE",
+        "image": "/assets/professional-bodies/05b6cd6ee72ff3b7.png"
+      },
+      {
+        "name": "Mohammed Irfan",
+        "role": "Vice Chair ? EEE",
+        "image": "/assets/professional-bodies/b1dd64a14c240124.png"
+      },
+      {
+        "name": "Aldin K Immanuel",
+        "role": "Secretary ? CSE",
+        "image": "/assets/professional-bodies/ae3ca679061e2924.png"
+      },
+      {
+        "name": "Anagha C",
+        "role": "Treasurer ? MR",
+        "image": "/assets/professional-bodies/6fd63f8278985921.png"
+      },
+      {
+        "name": "Mr. Jithin K Jose",
+        "role": "Student Branch Counsellor ? EEE",
+        "image": "/assets/professional-bodies/390ee1a23b17db29.png"
+      }
+    ],
+    "events": [
+      {
+        "title": "“INSPIRE INCLUSION”",
+        "date": "2024-03-02",
+        "venue": "Auditorium",
+        "description": "IEEE WIE AG JECC in collabaration with WDC and IEEE SB JECC celebrated International Women’s Day on 2nd march 2024 in the theme of “INSPIRE INCLUSION”. Catherina Maria, a distinguished cine artist and esteemed alumna of our institution, conducted a special session at 3pm.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/281"
+      },
+      {
+        "title": "EVOLVE - 2 day Flag ship event",
+        "date": "2025-03-01",
+        "venue": "Decennial Hall",
+        "description": "EVOLVE is a two day event conducted by IEEE SPS SBC and IEEE PES SBC Jyothi Engineering College in association with IEEE SB Jyothi Engineering College.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/268"
+      },
+      {
+        "title": "WEBINAR",
+        "date": "2020-06-27",
+        "venue": "",
+        "description": "Webinar on “What After 12th. How to Select A College” at 7 PM. Resource person, Rev. Fr. Roy Joseph Vadakkan, Secretary and Campus Head, Jyothi Engineering College.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/227"
+      },
+      {
+        "title": "WEBINAR",
+        "date": "2020-06-24",
+        "venue": "",
+        "description": "Webinar on “Power Electronics Converters for Electric Vehicles-New Generation Low Cost Solutions” at 7 PM. Resource person, Dr.Sanjeevikumar Padmanabhan from Aalborg University,Denmark",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/226"
+      },
+      {
+        "title": "WEBINAR",
+        "date": "2020-06-20",
+        "venue": "",
+        "description": "Webinar on “Scaling Career Heights: The Turning Point” at 7:30 PM. Resource person, Dr. T N Jagadeesh Kumar, who is a career mentor and a former Head of Employability Centre, Thrissur",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/225"
+      },
+      {
+        "title": "WEBINAR",
+        "date": "2020-06-17",
+        "venue": "",
+        "description": "Webinar on “Dodecagonal Voltage Space Vectors for Induction Motor Drives” at 7:30 PM. Resource person, Dr. Sumit Pramanick, who is an Assistant Professor, Dept. of Electrical Engineering, IIT Delhi",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/224"
+      },
+      {
+        "title": "WEBINAR",
+        "date": "2020-06-13",
+        "venue": "",
+        "description": "Webinar on “Introduction to Telecommunication” at 7:30 PM. Resource person, Ms.Staji Wilson, Assistant Engineer at TCS, Bangalore",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/223"
+      },
+      {
+        "title": "WEBINAR",
+        "date": "2020-06-08",
+        "venue": "",
+        "description": "Webinar on “Change Management” at 7 PM. Resource person, The Director & Chairman of LEAD College of Management, the Guinness world Record holder for delivering “The Longest Business Lesson”,Dr.Thomas George K",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/222"
+      },
+      {
+        "title": "WEBINAR",
+        "date": "2020-06-06",
+        "venue": "",
+        "description": "Webinar on “Study Abroad During These Uncertain Times” at 7:30 PM. Resource person, by Mr. N V Subrahmanyam, Director of ‘K C Overseas Education’, Coimbatore",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/221"
+      },
+      {
+        "title": "WEBINAR",
+        "date": "2020-06-02",
+        "venue": "",
+        "description": "Webinar on “Introduction to MATLAB” at 2 PM. Resource person, Dr. Nisha P V, Dept. of Electrical and Electronics Engineering, Jyothi Engineering College",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/220"
+      },
+      {
+        "title": "WEBINAR",
+        "date": "2020-05-31",
+        "venue": "",
+        "description": "Interactive session on “Fitness and Health- A Flexible Approach” at 7 PM. Resource Person - Mr.Rajeev Ambat,CEO and Chief Health Officer of ‘NuvoVivo’, an online wellness clinic",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/219"
+      },
+      {
+        "title": "WEBINAR",
+        "date": "2020-05-29",
+        "venue": "",
+        "description": "Interactive session on “Achieving Targets in Academics” at 10:30 PM. Resource Person - Director of Academics of jyothi Engineering college, Rev. Dr. Jose Kannampuzha",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/218"
+      },
+      {
+        "title": "WEBINAR",
+        "date": "2020-05-27",
+        "venue": "",
+        "description": "Interactive session on “Face The Situation Without Giving Up” at 3 PM. Resource Person - Dr. Regunath Parakkal,who is a psychologist recognized as “Trainer of Trainers” by the Govt. of India",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/217"
+      },
+      {
+        "title": "WEBINAR",
+        "date": "2020-05-25",
+        "venue": "",
+        "description": "Webinar on “Train Your Mind to be an Entrepreneur” at 8 PM. Resource Person - Mr.C M Nazeer,who is a Mind Power Trainer and Success Coach",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/216"
+      },
+      {
+        "title": "WEBINAR",
+        "date": "2020-05-24",
+        "venue": "",
+        "description": "Webinar on “New Trends in Industrial Lighting” at 3 PM. Resource person - Mr.Anandhu S Kumar,Senior Executive Light Designing, Light Solution Group-Wipro Lighting",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/215"
+      },
+      {
+        "title": "WEBINAR",
+        "date": "2020-05-21",
+        "venue": "",
+        "description": "An interactive session on “BMW Motorrad” at 8 PM. Resource Person, Mr. R. S. Nithin, Team Lead and Trip Coordinator of Trivandrum BMW Riders",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/214"
+      },
+      {
+        "title": "WEBINAR",
+        "date": "2020-05-19",
+        "venue": "Jyothi Engineering College",
+        "description": "Webinar on “PCB Design and Simulation”, at 11 am. Resource Person Assistant professor Mr. Jinesh K J",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/213"
+      },
+      {
+        "title": "WEBINAR",
+        "date": "2020-05-17",
+        "venue": "",
+        "description": "Webinar on \"Introduction to Python”. at 3 pm. Resource Person - Mr. Dany Varghese, Post Graduate Research Student at the University of Surrey,UK",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/212"
+      },
+      {
+        "title": "WEBINAR",
+        "date": "2020-05-15",
+        "venue": "",
+        "description": "A webinar on “Introduction to arduino”, at 10 AM Resource Persons - Mr. Jithin K Jose - AP-EEE and Mr.Jinesh K J - AP-MR, Jyothi Engineering College",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/211"
+      },
+      {
+        "title": "Aziksa 15",
+        "date": "2015-08-08",
+        "venue": "Jyothi Engineering College",
+        "description": "IEEE SB Jyothi Engineering College organized two day national workshop AZIKSA 15 - Raspberry pi Python on August 7 & 8 ,2015. The Workshop inaugurated by the principal Dr.K.K.Babu. The workshop is conducted by ACT IIT,Kharakpur & Tech Bharath and the resource person was Mr. Nayen Mujadiya, R&D Engineer Sr I, Synopsys India Pvt. Ltd., Bangalore. Total 84 students from ECE,CSE,& EEE branches were participated in the workshop.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/18"
+      },
+      {
+        "title": "Android Development & Rhino 3D Workshop",
+        "date": "2017-08-26",
+        "venue": "Decennial Hall & CADD Lab, Civil Dept , Jyothi Engineering College",
+        "description": "The IEDC of Jyothi Engineering College conducted a one day workshop on “Android Development & Rhino 3D software for our students in association with IEEE. It has conducted in two places, one Android Development in Decennial Hall & other Rhino 3D software in CADD Lab, Civil Dept. About 55 students in Android Development & 33 Students in Rhino 3D participated. The Resource person for the Android Development workshop was Mohammed Thasneem P Software Engineer at Claysys Technology, Infopark, Kochi. The resource persons for the Rhino 3D software workshop were Mr. Athif Kurukkoli, Mr. Nizamudin K.Y., Mr. Riyas P.K. from Freelance Technology Innovationist, Fab Academy Graduates, Ex-Technology Innovation Fellow.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/17"
+      },
+      {
+        "title": "Ideation",
+        "date": "2017-07-10",
+        "venue": "EEE Seminar Hall,Jyothi Engineering College",
+        "description": "As part of the selection process for best ideas to be presented at INNOVATE an initiative by A P J Abdul Kalam Technological University for their technological fest KETKON to find the best solutions to the problems faced in the society in which IEDC collaborated with IEEE in hosting the event. The Ideation was judged by Fr.Dr.A K George,Mr. Biju C V,Dr. Anitha Jacob and Mr. Dany Varghese.The top 5 ideas selected from the college out of the 30 ideas screened were: 1. Agni :Fire extinguisher robot 2. Smart Water Irrigation System 3. Smart medicare system 4.Deafado:A best friend indeed 5.Ojus:A smart guidance system for the blind",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/16"
+      },
+      {
+        "title": "IEEE PES Quiz",
+        "date": "2017-03-10",
+        "venue": "VLSI Lab , Jyothi Engineering College",
+        "description": "IEEE PES Quiz Prelims Colleeg level conducted on 03-10-2017 for first year . 18 students from first year participated in the quiz competition . Mr. Sanuf S ,S1 MR and Daniel Mohan CE S1 are qualified in to next round.. They attendeded State Level at TKMCE, Kollam. Mr. Daniel Mohan (S1 - CE) won Second prize in the state level IEEE PES quiz 2017 Held at TKMCE Kollam on 04-11-2017",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/15"
+      },
+      {
+        "title": "Workshop on PCB Dsign",
+        "date": "2019-05-03",
+        "venue": "EEE Project Lab , Jyothi Engineering College, Cheruthuruthy, Thrissur",
+        "description": "A workshop on PCB Design conducted on 03-15-2019 in association with IEEE and IEEE- IAS .20 students from various branch participated in the workshop . Mr. Majeendran K , Lab Instructor , EEE Department handle the session . All students familiarized with PCB design tool Proteus ARES and manufactured their own PCB on copper clad with toner transfer method.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/14"
+      },
+      {
+        "title": "Workshop on Emerging Trends in Cyber Security",
+        "date": "2019-09-27",
+        "venue": "Computer Centre , Jyothi Engineering College, Cheruthuruthy, Thrissur",
+        "description": "IEEE SB & IEEE -IAS organized a one day workshop on “ Emerging Trends in Cyber Security” for students on September 27,2019 . The session handled By Mr. R S Nithin,Vice Chair IEEE Kerala Young Professionals.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/13"
+      },
+      {
+        "title": "IEEE Inauguration",
+        "date": "2019-09-27",
+        "venue": "Insight Hall , Jyothi Engineering College, Cheruthuruthy, Thrissur.",
+        "description": "Inauguration of IEEE & IEEE- IAS activities for current academic year is held on 27th September 2019. Mr. R S Nithin,Vice Chair IEEE Kerala Young Professional ,inaugurated the function and delivered the inaugural address. The inauguration held at 10.00am. There were 60 students including IEEE student members who participated in the function",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/12"
+      },
+      {
+        "title": "WORKSHOP ON DIGITAL FABRICATION",
+        "date": "2022-03-18",
+        "venue": "Jyothi FabLab",
+        "description": "How to Make (Almost) Anything How to Make (Almost) Anything is a one day workshop on Digital Fabrication conducted on 18th March 2022, organised by IEDC-JEC in association with IEEE, IEEE-IAS. The resource person was Mr. Abel Tomy, awardee of the ‘FAME’ award by FABLAB. It was conducted at the college FabLab. The event had 30 registrants. An overview of Fabrication machines was shared while keeping a constant interactive conversation with the participants. A component was also fabricated on the UltiMaker 2+ 3D printer and breezed through each machine at the FabLab.Total 17 Students from various department attended the program.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/10"
+      },
+      {
+        "title": "Workshop on Electric Vehicles Technologies",
+        "date": "2022-04-13",
+        "venue": "TATA IIIC LAB , Jyothi Engineering College",
+        "description": "A one day workshop on Electric Vehicles Technologies conducted by IEEE IAS SBC and IEDC Jyothi Engineering College in association with IEEE-SB and Department of Electrical and Electronics Engineering in collaboration with TATA IIIC held on 13th April 2022 at TATA IIIC LAB of Jyothi Engineering College was started at 9:00am.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/9"
+      },
+      {
+        "title": "ELECTRO DOMESTICOS",
+        "date": "2022-04-29",
+        "venue": "Jyothi Engineering College, Cheruthuruthy, Thrissur.",
+        "description": "The Domestic Exhibition and Demonstration named 'ELECRODOMESTICOS' was conducted by IEEE SBC in collaboration with IEEE-IAS SBC and Department of Electrical and Electronics Engineering JEC on Friday, 29th April 2022.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/8"
+      },
+      {
+        "title": "SRISHTI",
+        "date": "2022-04-30",
+        "venue": "Jyothi Engineering College, Cheruthuruthy, Thrissur.",
+        "description": "IEEE SBC in association with IEDC Jyothi Engineering College organized a Project Expo 'SRISHTI' on Saturday, 30th April 2022, along with the tech fest 'THARANG'. The expo featured 15 projects from different colleges.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/7"
+      },
+      {
+        "title": "ROBOSHOW",
+        "date": "2022-04-30",
+        "venue": "Jyothi Engineering College, Cheruthuruthy, Thrissur.",
+        "description": "The ROBOSHOW conducted by IEEE SBC in association with IEEE-PELS SBC on Saturday, 30th April 2022 at college auditorium and was started at 10.00 AM.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/6"
+      },
+      {
+        "title": "PCB DESIGN WORKSHOP",
+        "date": "2022-06-23",
+        "venue": "Jyothi Engineering College, Cheruthuruthy, Thrissur.",
+        "description": "A one day workshop on PCB Designing was conducted by IEEE SBC in association with IEEE-PELS SBC and Department of Electrical and Electronics Engineering on Wednesday, 23rd June, 2022.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/5"
+      },
+      {
+        "title": "Industrial Visit",
+        "date": "2022-07-02",
+        "venue": "SARK CABLES Pvt Ltd., Kanjikode, Palakkad.",
+        "description": "An industrial visit was organized by IEEE SBC in collaboration with IEEE-IAS SBC on Saturday, 2nd July 2022.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/4"
+      },
+      {
+        "title": "Industrial Visit",
+        "date": "2022-07-02",
+        "venue": "E L POWER TRANSFORMERS Pvt Ltd., Kanjikode, Palakkad.",
+        "description": "An industrial visit was organized by IEEE SBC in collaboration with IEEE-PELS SBC on Saturday, 2nd July 2022.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/1"
+      }
+    ],
+    "logo": "/assets/professional-bodies/df2760438ff72fa1.png",
+    "contact": "ieee@jecc.ac.in"
+  },
+  {
+    "source": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/professionalBodies/IEEE-IAS",
+    "about": [
+      "Jyothi Engineering College's Industry Applications Society (IAS) is dedicated to bridging the gap between innovative research and practical industry applications. By creating a collaborative environment, IAS connects students, faculty, and industry professionals, enabling the transformation of theoretical research into real-world solutions. This integration fosters the enhancement of technical skills, encourages sustainable development, and drives significant technological advancements. IAS plays a pivotal role in preparing students for industry challenges by offering hands-on experiences through workshops, seminars, and projects.",
+      "Through its initiatives, IAS not only promotes the practical application of academic knowledge but also contributes to the overall growth and innovation within the engineering field. By maintaining a strong link between academia and industry, IAS ensures that students are well-equipped with the necessary skills and knowledge to excel in their careers. The society's efforts in linking research to practice serve as a catalyst for sustainable development and continuous improvement in technology, making it an essential part of Jyothi Engineering College's commitment to excellence in engineering education."
+    ],
+    "mission": [
+      "To be a world leader in the advancement of technology and dissemination of technical information, to support professionals engaged in the applications of electrical and electronic engineering to industry."
+    ],
+    "vision": [
+      "To be a world leader in the advancement of technology and dissemination of technical information to support professionals engaged in the applications of Electrical and Electronic engineering to industry"
+    ],
+    "team": [
+      {
+        "name": "Muhammed Muhsin S",
+        "role": "Chair ? MR",
+        "image": "/assets/professional-bodies/54d3c12d5ac71135.png"
+      },
+      {
+        "name": "Nimisha Norburt",
+        "role": "Vice Chair ? CSE",
+        "image": "/assets/professional-bodies/495b05e13d87ab96.png"
+      },
+      {
+        "name": "Alphin Dominic",
+        "role": "Secretary ? EEE",
+        "image": "/assets/professional-bodies/f4ad6b49cbdbb1ce.png"
+      },
+      {
+        "name": "Abhijith K M",
+        "role": "Joint Secretary ? MR",
+        "image": "https://www.jecc.ac.in/Department/admin/uploads/professionalBodies/officeBearers/Abhijith.jpg"
+      },
+      {
+        "name": "Vrindha Mohandas",
+        "role": "Treasurer ? MR",
+        "image": "/assets/professional-bodies/4b00054982c4b841.png"
+      },
+      {
+        "name": "Mr. Jithin K. Jose",
+        "role": "IEEE STUDENT BRANCH COUNSELOR ? EEE",
+        "image": "/assets/professional-bodies/8db5328c862dc55c.png"
+      },
+      {
+        "name": "Mr. Jithin K. Jose",
+        "role": "IEEE-IAS STAFF ADVISOR ? EEE",
+        "image": "/assets/professional-bodies/f112e1ca1247da4f.png"
+      }
+    ],
+    "events": [
+      {
+        "title": "LED Workshop",
+        "date": "2025-02-23",
+        "venue": "EEE Lab",
+        "description": "LED making workshop for the 2nd year students of EEE Department",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/271"
+      },
+      {
+        "title": "Hand-Drawn Poster Making Competition - \"From Fossil Fuels to Future Fuels\"",
+        "date": "2025-02-27",
+        "venue": "EEE S4 Classroom (WAB 105)",
+        "description": "IEEE IAS SBC JECC, in collaboration with IEEE SB JECC, proudly presents an exciting Hand-Drawn Poster Making Competition designed to spark creativity and innovation. This event invites participants to explore the critical transition \"From Fossil Fuels to Future Fuels\", showcasing artistic perspectives on sustainable energy solutions that will shape our future.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/269"
+      },
+      {
+        "title": "Industrial Visit",
+        "date": "2022-07-02",
+        "venue": "SARK CABLES PvtLtd., Kanjikode, Palakkad.",
+        "description": "An industrial visit to 'SARK Cables Pvt Ltd.', Kanjikode, Palakkad was organized by IEEE-IAS SBC on Saturday, 2nd July 2022.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/91"
+      },
+      {
+        "title": "ELECTRO DOMESTICOS",
+        "date": "2022-04-29",
+        "venue": "Jyothi Engineering College, Cheruthuruthy, Thrissur.",
+        "description": "The Domestic Exhibition and Demonstration named 'ELECRODOMESTICOS' was conducted by IEEE-IAS SBC and Department of Electrical and Electronics Engineering JEC on Friday, 29th April 2022.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/90"
+      },
+      {
+        "title": "Workshop on Electric Vehicles Technologies",
+        "date": "2022-04-13",
+        "venue": "TATA IIIC LAB , Jyothi Engineering College",
+        "description": "A one day workshop on Electric Vehicles Technologies conducted by IEEE IAS SBC and IEDC Jyothi Engineering College in association with IEEE-SB and Department of Electrical and Electronics Engineering in collaboration with TATA IIIC held on 13th April 2022 at TATA IIIC LAB of Jyothi Engineering College was started at 9:00am.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/89"
+      },
+      {
+        "title": "Webinar on Power of Communities, on 6th June 2021 by Ms. Ananya R, Associate Software Engineer, Accenture How to Make (Almost) Anything",
+        "date": "2022-03-18",
+        "venue": "Jyothi FabLab",
+        "description": "How to Make (Almost) Anything is a one day workshop on Digital Fabrication conducted on 18th March 2022, organised by IEDC-JEC in association with IEEE, IEEE-IAS. The resource person was Mr. Abel Tomy, awardee of the ‘FAME’ award by FABLAB. It was conducted at the college FabLab. The event had 30 registrants. An overview of Fabrication machines was shared while keeping a constant interactive conversation with the participants. A component was also fabricated on the UltiMaker 2+ 3D printer and breezed through each machine at the FabLab.Total 17 Students from various department attended the program.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/88"
+      },
+      {
+        "title": "Activities",
+        "date": "2020-06-12",
+        "venue": "Jyothi Engineering College",
+        "description": "The All Kerala Project Competition jointly organized by IEEE IA/IE/PELS Jt. Chapter Kerala Section, IEEE SB Jyothi Engineering College, IAS SBC Jyothi Engineering College & IEDC Jyothi Engineering College in association with Department of Electrical and Electronics Engineering, Jyothi Engineering College conducted in online mode",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/87"
+      },
+      {
+        "title": "Activities",
+        "date": "2020-08-05",
+        "venue": "Jyothi Engineering College",
+        "description": "Webinar on “Renewable Integration in the Grid Challenges and Opportunities” at 7.30 PM. Resource person, Dr. Abhijit Kshirsagar, Professor, IIT Dharwad",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/86"
+      },
+      {
+        "title": "Activities",
+        "date": "2020-07-22",
+        "venue": "Jyothi Engineering College",
+        "description": "Webinar on “Introducing IEEE Member benefits, Resources and Opportunities ” at 2 PM. Resource person, Dr. Chun Che Lance Fung, Emeritus Professor, Murdoch University",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/85"
+      },
+      {
+        "title": "Activities",
+        "date": "2020-04-07",
+        "venue": "Jyothi Engineering College",
+        "description": "Webinar on “New Trends in Lighting Design” at 7.30 PM. Resource person, Adhitya S., Assistant Manager-Operations, Sodfos Engineering Consultancy",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/84"
+      },
+      {
+        "title": "Activities",
+        "date": "2020-06-27",
+        "venue": "Jyothi Engineering College",
+        "description": "Webinar on “What After 12th. How to Select A College” at 7 PM. Resource person, Rev. Fr. Roy Joseph Vadakkan, Secretary and Campus Head, Jyothi Engineering College.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/83"
+      },
+      {
+        "title": "Activities",
+        "date": "2020-06-24",
+        "venue": "Jyothi Engineering College",
+        "description": "Webinar on “Power Electronics Converters for Electric Vehicles-New Generation Low Cost Solutions” at 7 PM. Resource person, Dr.Sanjeevikumar Padmanabhan from Aalborg University,Denmark",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/82"
+      },
+      {
+        "title": "Activities",
+        "date": "2020-06-20",
+        "venue": "Jyothi Engineering College",
+        "description": "Webinar on “Scaling Career Heights: The Turning Point” at 7:30 PM. Resource person, Dr. T N Jagadeesh Kumar, who is a career mentor and a former Head of Employability Centre, Thrissur",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/81"
+      },
+      {
+        "title": "Activities",
+        "date": "2020-06-17",
+        "venue": "Jyothi Engineering College",
+        "description": "Webinar on “Dodecagonal Voltage Space Vectors for Induction Motor Drives” at 7:30 PM. Resource person, Dr. Sumit Pramanick, who is an Assistant Professor, Dept. of Electrical Engineering, IIT Delhi",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/80"
+      },
+      {
+        "title": "Activities",
+        "date": "2020-06-13",
+        "venue": "Jyothi Engineering College",
+        "description": "Webinar on “Introduction to Telecommunication” at 7:30 PM. Resource person, Ms.Staji Wilson, Assistant Engineer at TCS, Bangalore",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/79"
+      },
+      {
+        "title": "Activities",
+        "date": "2020-06-08",
+        "venue": "Jyothi Engineering College",
+        "description": "Webinar on “Change Management” at 7 PM. Resource person, The Director & Chairman of LEAD College of Management, the Guinness world Record holder for delivering “The Longest Business Lesson”,Dr.Thomas George K",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/78"
+      },
+      {
+        "title": "Activities",
+        "date": "2020-06-06",
+        "venue": "Jyothi Engineering College",
+        "description": "Webinar on “Study Abroad During These Uncertain Times” at 7:30 PM. Resource person, by Mr. N V Subrahmanyam, Director of ‘K C Overseas Education’, Coimbatore",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/77"
+      },
+      {
+        "title": "Activities",
+        "date": "2020-06-02",
+        "venue": "Jyothi Engineering College",
+        "description": "Webinar on “Introduction to MATLAB” at 2 PM. Resource person, Dr. Nisha P V, Dept. of Electrical and Electronics Engineering, Jyothi Engineering College :",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/76"
+      },
+      {
+        "title": "Activities",
+        "date": "2020-05-31",
+        "venue": "Jyothi Engineering College",
+        "description": "Interactive session on “Fitness and Health- A Flexible Approach” at 7 PM. Resource Person - Mr.Rajeev Ambat,CEO and Chief Health Officer of ‘NuvoVivo’, an online wellness clinic",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/75"
+      },
+      {
+        "title": "Activities",
+        "date": "2020-05-29",
+        "venue": "Jyothi Engineering College",
+        "description": "Interactive session on “Achieving Targets in Academics” at 10:30 PM. Resource Person - Director of Academics of jyothi Engineering college, Rev. Dr. Jose Kannampuzha",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/74"
+      },
+      {
+        "title": "Activities",
+        "date": "2020-05-27",
+        "venue": "Jyothi Engineering College",
+        "description": "Interactive session on “Face The Situation Without Giving Up” at 3 PM. Resource Person - Dr. Regunath Parakkal,who is a psychologist recognized as “Trainer of Trainers” by the Govt. of India",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/73"
+      },
+      {
+        "title": "Activities",
+        "date": "2020-05-25",
+        "venue": "Jyothi Engineering College",
+        "description": "Webinar on “Train Your Mind to be an Entrepreneur” at 8 PM. Resource Person - Mr.C M Nazeer,who is a Mind Power Trainer and Success Coach",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/72"
+      },
+      {
+        "title": "Activities",
+        "date": "2020-05-24",
+        "venue": "Jyothi Engineering College",
+        "description": "Webinar on “New Trends in Industrial Lighting” at 3 PM. Resource person - Mr.Anandhu S Kumar,Senior Executive Light Designing, Light Solution Group-Wipro Lighting",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/71"
+      },
+      {
+        "title": "Activities",
+        "date": "2020-05-21",
+        "venue": "Jyothi Engineering College",
+        "description": "An interactive session on “BMW Motorrad” at 8 PM. Resource Person, Mr. R. S. Nithin, Team Lead and Trip Coordinator of Trivandrum BMW Riders",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/70"
+      },
+      {
+        "title": "Activities",
+        "date": "2020-05-19",
+        "venue": "Jyothi Engineering College",
+        "description": "Webinar on “PCB Design and Simulation”, at 11 am. Resource Person Assistant professor Mr. Jinesh K J",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/69"
+      },
+      {
+        "title": "Activities",
+        "date": "2020-05-17",
+        "venue": "Jyothi Engineering College",
+        "description": "Webinar on \"Introduction to Python”. at 3 pm. Resource Person - Mr. Dany Varghese, Post Graduate Research Student at the University of Surrey,UK",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/68"
+      },
+      {
+        "title": "Activities",
+        "date": "2020-05-15",
+        "venue": "Jyothi Engineering College",
+        "description": "A webinar on “Introduction to arduino”, at 10 AM Resource Persons - Mr. Jithin K Jose - AP-EEE and Mr.Jinesh K J - AP-MR",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/67"
+      },
+      {
+        "title": "Activities",
+        "date": "2019-09-27",
+        "venue": "Jyothi Engineering College",
+        "description": "Workshop on Cyber Security -Resource person Mr. R. S. Nithin, Vice Chair, IEEE Kerala Young Professionals",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/66"
+      },
+      {
+        "title": "Activities",
+        "date": "2019-05-04",
+        "venue": "Jyothi Engineering College",
+        "description": "One day workshop on PCB design- Resource person;- Mr. Majeendran K, Department of EEE, Jyothi Engineering College.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/65"
+      },
+      {
+        "title": "Activities",
+        "date": "2019-05-02",
+        "venue": "Jyothi Engineering College",
+        "description": "Idea Pitching Contest Organised by IEDC and IEEE-IAS-Prize money 25K",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/64"
+      },
+      {
+        "title": "Activities",
+        "date": "2019-04-26",
+        "venue": "Jyothi Engineering College",
+        "description": "Project exhibition for the first year students as a part of Innovative Idea Design Contest",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/63"
+      },
+      {
+        "title": "Activities",
+        "date": "2018-06-30",
+        "venue": "Jyothi Engineering College",
+        "description": "Coding Contest for third and fourth year B.tech students jointly organising by IEEE IA/IE/PELS Jt. Kerala Chapter and UST Global preliminary will be conducted .",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/62"
+      },
+      {
+        "title": "Activities",
+        "date": "2018-03-12",
+        "venue": "Jyothi Engineering College",
+        "description": "A Talk on \"Higher Education Opportunities in Canada and Overseas\"-Resource Person, Mr CARLOS BENZAQUEN, LINKED Education, Canada",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/61"
+      },
+      {
+        "title": "Activities",
+        "date": "2018-02-10",
+        "venue": "Jyothi Engineering College",
+        "description": "An Interactive session on emerging perspective of research field-resource person, Dr. Malka. N. Halgamuge, department of Electrical Engineering, University of Melbourne, Victoria, Australia.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/60"
+      },
+      {
+        "title": "Activities",
+        "date": "2018-02-02",
+        "venue": "Jyothi Engineering College",
+        "description": "A workshop on \"Electrical and Mechanical Plumbing\"",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/59"
+      },
+      {
+        "title": "Activities",
+        "date": "2018-02-02",
+        "venue": "Jyothi Engineering College",
+        "description": "Inaugural ceremony of IEEE - IAS-Chief Guest, S. Jayakrishnan, IRSEE, Senior Divisional Electrical Engineer (Traction Distribution), Southern Railway, Palakkad Division",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/58"
+      },
+      {
+        "title": "Activities",
+        "date": "2017-11-23",
+        "venue": "Jyothi Engineering College",
+        "description": "A Design Project presentation",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/57"
+      },
+      {
+        "title": "Activities",
+        "date": "2017-11-17",
+        "venue": "Jyothi Engineering College",
+        "description": "An introductory course in MATLAB and technical computing",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/56"
+      },
+      {
+        "title": "ACTIVITIES",
+        "date": "2017-11-11",
+        "venue": "Jyothi Engineering College",
+        "description": "‘Idea pitching’ contest",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/19"
+      }
+    ],
+    "logo": "/assets/professional-bodies/da2bc2310e15a57c.png"
+  },
+  {
+    "source": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/professionalBodies/IEEE-PELS",
+    "about": [],
+    "team": [
+      {
+        "name": "Nandhana V. J.",
+        "role": "Secretary ? CSE",
+        "image": "/assets/professional-bodies/49398e60a293466a.png"
+      },
+      {
+        "name": "Aswathy S",
+        "role": "Joint Secretary ? AD",
+        "image": "/assets/professional-bodies/51018b26566b4fff.png"
+      },
+      {
+        "name": "Akash N. M.",
+        "role": "Vice Chair ? MR",
+        "image": "/assets/professional-bodies/167fb36c8caab5c5.png"
+      },
+      {
+        "name": "Sneha Pradeep",
+        "role": "Chair ? CSE",
+        "image": "/assets/professional-bodies/d0f43f1595b36188.png"
+      },
+      {
+        "name": "Sreelaksmi M. S.",
+        "role": "Treasurer ? MR",
+        "image": "https://www.jecc.ac.in/Department/admin/uploads/professionalBodies/officeBearers/Sreelakshmi_MR.jpg"
+      },
+      {
+        "name": "Mr. Jithin K. Jose",
+        "role": "IEEE STUDENT BRANCH COUNSELOR ? EEE",
+        "image": "/assets/professional-bodies/4f337704704c8207.png"
+      },
+      {
+        "name": "Mr. Jithin K. Jose",
+        "role": "IEEE-PELS STAFF ADVISOR ? EEE",
+        "image": "/assets/professional-bodies/e0275e9a74ea225e.png"
+      }
+    ],
+    "events": [
+      {
+        "title": "Seminar on the topic \"Digital Revolution: Web3 and the Rise of NFTs\"",
+        "date": "2024-04-03",
+        "venue": "EEE Seminar Hall",
+        "description": "Seminar on the topic \"Digital Revolution: Web3 and the Rise of NFTs\" conducted by Mr. Nandakishor, a distinguished speaker from the S8 Mechatronics Department.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/279"
+      },
+      {
+        "title": "How to Make (Almost) Anything",
+        "date": "2022-03-18",
+        "venue": "Jyothi Engineering College",
+        "description": "",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/94"
+      },
+      {
+        "title": "Workshop on Electric Vehicles Technologies",
+        "date": "2022-04-13",
+        "venue": "TATA IIIC LAB , Jyothi Engineering College",
+        "description": "",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/93"
+      },
+      {
+        "title": "SRISHTI",
+        "date": "2022-04-30",
+        "venue": "Jyothi Engineering College, Cheruthuruthy, Thrissur.",
+        "description": "IEEE SBC in association with IEDC Jyothi Engineering College organized a Project Expo 'SRISHTI' on Saturday, 30th April 2022, along with the tech fest 'THARANG'. The expo featured 15 projects from different colleges.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/92"
+      },
+      {
+        "title": "ROBOSHOW",
+        "date": "2022-04-30",
+        "venue": "Jyothi Engineering College, Cheruthuruthy, Thrissur.",
+        "description": "The ROBOSHOW conducted by IEEE SBC in association with IEEE-PELS SBC on Saturday, 30th April 2022 at college auditorium and was started at 10.00 AM.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/22"
+      },
+      {
+        "title": "PCB DESIGN WORKSHOP",
+        "date": "2022-06-23",
+        "venue": "Jyothi Engineering College, Cheruthuruthy, Thrissur.",
+        "description": "A one day workshop on PCB Designing was conducted by IEEE SBC in association with IEEE-PELS SBC and Department of Electrical and Electronics Engineering on Wednesday, 23rd June, 2022.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/21"
+      },
+      {
+        "title": "Industrial Visit",
+        "date": "2022-07-02",
+        "venue": "E L POWER TRANSFORMERS Pvt Ltd., Kanjikode, Palakkad.",
+        "description": "An industrial visit was organized by IEEE SBC in collaboration with IEEE-PELS SBC on Saturday, 2nd July 2022.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/20"
+      }
+    ]
+  },
+  {
+    "source": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/professionalBodies/IEEE-WiE",
+    "about": [],
+    "team": [
+      {
+        "name": "Arya Krishnan",
+        "role": "Vice Chair ? CSE",
+        "image": "/assets/professional-bodies/fcf96c78ceec0d01.png"
+      },
+      {
+        "name": "Malavika",
+        "role": "Treasurer ? CSE",
+        "image": "/assets/professional-bodies/cf9c09866485eca0.png"
+      },
+      {
+        "name": "Oviya",
+        "role": "Joint Secretary ? CSE",
+        "image": "/assets/professional-bodies/d76441a9423eae2b.png"
+      },
+      {
+        "name": "Mr. Jithin K. Jose",
+        "role": "IEEE STUDENT BRANCH COUNSELOR ? EEE",
+        "image": "/assets/professional-bodies/a803a97704a7ec5a.png"
+      }
+    ],
+    "events": [
+      {
+        "title": "“INSPIRE INCLUSION”",
+        "date": "2024-03-02",
+        "venue": "Auditorium",
+        "description": "IEEE WIE AG JECC in collaboration with WDC and IEEE SB JECC celebrated International Women’s Day on 2nd March 2024 in the theme of “INSPIRE INCLUSION”. Catherina Maria, a distinguished cine artist and esteemed alumna of our institution, conducted a special session at 3pm.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/280"
+      },
+      {
+        "title": "International Women's Day Celebration",
+        "date": "2025-03-01",
+        "venue": "Decennial Hall",
+        "description": "International Women's day celebration in assocaition with Women's Development Cell, Jyothi Engineering College. Chief Guest Ms. Renu Sreeranj, COO, vishram Builders, Thrissur.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/270"
+      },
+      {
+        "title": "TOON TIME : Cartoon Making Competition",
+        "date": "2023-03-11",
+        "venue": "Online Submission",
+        "description": "The IEEE-WIE SB JECC in collaboration with IEEE-WIE AISAT SB and IEEE-WIE CEK SB conducted an online \"TOON TIME : Cartoon Making Competition\" as part of the WIEbiela : WIE WEEK CELEBRATION 2023. The cartoon making competition is to showcase one's sense of artistry related to character design and sense of artistry. The topic for the cartoon making was 'Work Life Balance of Women in STEM'. The competition was judged by a panel of experts, which included renowned cartoonists and faculty members from collaborating colleges. The judges evaluated the cartoons based on criteria such as creativity, originality, and relevance to the theme. Prizes were awarded to the top two winners, and certificates of participation were given to all participants. The winners of the competition were Sandra Saji of MASAP Kottayam, and Fathima Thasneem of MITS Varikoli.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/25"
+      },
+      {
+        "title": "SPEAK UP : Just A Minute\" - Online Competition",
+        "date": "2023-10-03",
+        "venue": "Google Meet",
+        "description": "The IEEE-WIE SB JECC in collaboration with IEEE-WIE AISAT SB and IEEE-WIE CEK SB conducted an online Speak Up competition namely \"SPEAK UP : Just.A.Minute\" as part of the WIEbiela : WIE WEEK CELEBRATION 2023. This contest provided a platform for the participants to hone their speaking skills, share their ideas and inspire others. The competition was held via google meet on 10th March 2023 beginning from 7.00pm. Each participant was given a topic on the spot, on which they are supposed to speak for a minute straight. Based on certain criterions such as clarity, logical construction of thoughts and presentation of the given topics marks were awarded amd summed up to choose the winners respectively. The winners of the competition are Diya Peter of MITS, Kochi and Adithya Shaji E of CEK, Kottayam, securing the 1st and 2nd prize respectively.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/24"
+      },
+      {
+        "title": "Talk Session on \"Embrace Equity\"",
+        "date": "2023-03-08",
+        "venue": "Google Meet",
+        "description": "The IEEE-WIE SB JECC in collaboration with IEEE-WIE AISAT SB and IEEE-WIE CEK SB conducted an online Speak Up competition namely \"SPEAK UP : Just.A.Minute\" as part of the WIEbiela : WIE WEEK CELEBRATION 2023. This contest provided a platform for the participants to hone their speaking skills, share their ideas and inspire others. The competition was held via google meet on 10th March 2023 beginning from 7.00pm. Each participant was given a topic on the spot, on which they are supposed to speak for a minute straight. Based on certain criterions such as clarity, logical construction of thoughts and presentation of the given topics marks were awarded amd summed up to choose the winners respectively. The winners of the competition are Diya Peter of MITS, Kochi and Adithya Shaji E of CEK, Kottayam, securing the 1st and 2nd prize respectively.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/23"
+      }
+    ]
+  },
+  {
+    "source": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/professionalBodies//CSI",
+    "about": [
+      "The seed for the Computer Society of India (CSI) was first shown in the year 1965 with a handful of IT enthusiasts who were a computer user group and felt the need to organize their activities. They also wanted to share their knowledge and exchange ideas on what they felt was a fast emerging sector. Today the CSI takes pride in being the largest and most professionally managed association of and for IT professionals in India. The purposes of the Society are scientific and educational directed towards the advancement of the theory and practice of computer science and IT. The organisation has grown to an enviable size of 100,000 strong members consisting of professionals with varied backgrounds including Software developers, Scientists, Academicians, Project Managers, CIO's , CTO's & IT vendors to just name a few. It has spread its branches all over the country. Currently having more than 500 student branches and rooted firmly at 73 different locations, CSI has plans of opening many more chapters & activity centers in smaller towns and cities of the country. The idea is to spread the knowledge, and provide opportunities to as many interested as possible.",
+      "CSI @ Jyothi Started in November 2008 with 173 student members and 11 staff members now it is 342 members. It has been set up for improving the technical knowledge of students and bringing them closer to the practical world of computer science and technology. Institutional Membership No. 100955 Name of the student Branch : CSI@JYOTHI"
+    ],
+    "mission": [
+      "To promote and advance the knowledge and understanding of computer science and technology among students"
+    ],
+    "vision": [
+      "To foster the growth of the computer industry and its related fields."
+    ],
+    "team": [
+      {
+        "name": "Dr. Swapna B Sasi",
+        "role": "Student Branch Counselor ? CSE",
+        "image": "/assets/professional-bodies/49b1496055d56fba.png"
+      },
+      {
+        "name": "SHALVIN SHABU",
+        "role": "Student Branch President ? AD",
+        "image": "/assets/professional-bodies/ef3b73eeced7cfef.png"
+      },
+      {
+        "name": "AASHNA JOSE ALAPPATTU",
+        "role": "VICE PRESIDENT ? CSE",
+        "image": "/assets/professional-bodies/7e9c9fbe2d90a2eb.png"
+      },
+      {
+        "name": "NEERAJ BABU N S",
+        "role": "SECRETARY ? CSE",
+        "image": "/assets/professional-bodies/e8d46c9de2d0a2e5.png"
+      },
+      {
+        "name": "ABHINAV S",
+        "role": "VICE SECRETARY ? CSE",
+        "image": "/assets/professional-bodies/8f8d7fceb3768303.png"
+      },
+      {
+        "name": "ABHIJITH M",
+        "role": "TREASURER ? CSE",
+        "image": "/assets/professional-bodies/a85dda9014116aae.png"
+      },
+      {
+        "name": "HAREESH P DAS",
+        "role": "JOINT TREASURER ? CY",
+        "image": "/assets/professional-bodies/e514c5190f30cdd9.png"
+      },
+      {
+        "name": "SHREYA JOHN BOSCO K",
+        "role": "PRO ? AD",
+        "image": "/assets/professional-bodies/73a462ec43f76e6b.png"
+      },
+      {
+        "name": "VIVEK P D",
+        "role": "JOINT PRO ? CSE",
+        "image": "/assets/professional-bodies/ba09b39022df47da.png"
+      }
+    ],
+    "events": [
+      {
+        "title": "Talk on “Bridging Innovation and Market Needs: A Roadmap to Startup Success”",
+        "date": "2024-09-02",
+        "venue": "Decennial",
+        "description": "Talk by Ms. Aswathy Wilson,CSE Department on the topic “Bridging Innovation and Market Needs: A Roadmap to Startup Success”",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/243"
+      },
+      {
+        "title": "Capture The Flag",
+        "date": "2024-10-02",
+        "venue": "Decennial",
+        "description": "In Level 1, participants were required to solve a series of 15 questions focused on Batch File scripting. Level 2 introduced an additional set of five coding challenges hosted on the HackerRank platform",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/242"
+      },
+      {
+        "title": "Tink-Her-Hack 2.0",
+        "date": "2024-03-02",
+        "venue": "Auditorium",
+        "description": "Tink-Her-Hack 2.0, a women-exclusive hackathon, was held at the college auditorium on March 2nd and March 3rd, 2024, organized by TinkerHub JEC in collaboration with the TinkerHub Foundation. The event garnered sponsorship from various clubs including IEDC, IIC, IEI, CSI, and AIDA of Jyothi Engineering College.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/241"
+      },
+      {
+        "title": "Illuminate Workshop",
+        "date": "2024-12-18",
+        "venue": "Decennial Hall",
+        "description": "The Illuminate Workshop, organized by E-Cell Jyothi Engineering College in collaboration with E-Cell IIT Bombay and IEDC, proudly sponsored by CSI, IEI and ISTE of Jyothi Engineering College, was held on 18th December 2024 to foster entrepreneurial skills and ignite a passion for innovation among students.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/240"
+      },
+      {
+        "title": "Road to DEVCON",
+        "date": "2024-07-30",
+        "venue": "CC",
+        "description": "Devcon is an intensive introduction for new Ethereum explorers, a global family reunion for those already a part of our ecosystem, and a source of energy and creativity for all",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/239"
+      },
+      {
+        "title": "AI coding workshop",
+        "date": "2023-03-25",
+        "venue": "AN lab",
+        "description": "AI coding using artificial intelligence (AI) to create code based on a user's instructions was discussed",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/238"
+      },
+      {
+        "title": "How to be a Successful Engineer",
+        "date": "2024-09-07",
+        "venue": "ECE Seminar Hall",
+        "description": "Talk By Mr.Devadath P R,Jyothi Alumnus '24 Batch",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/230"
+      },
+      {
+        "title": "Talk on RPA(UI Path)",
+        "date": "2022-12-08",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr.Rahul Unnikrishnan,RPA Specialist,TECH Mahindra,Internal Event",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/109"
+      },
+      {
+        "title": "Talk on Building your brand for Career growth",
+        "date": "2022-11-11",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr.Serin Paul,Product Manager,GO TO Group,Internal Event",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/108"
+      },
+      {
+        "title": "Lecture Series -Cryptography & Number Theory",
+        "date": "2021-12-04",
+        "venue": "Jyothi Engineering College",
+        "description": "Dr. Vinod Pathari, Associate Professor, CSE Department, NIT Calicut,External event",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/107"
+      },
+      {
+        "title": "Cicada -Coding Event",
+        "date": "2021-10-10",
+        "venue": "Jyothi Engineering College",
+        "description": "Thinker Bytes,External event",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/106"
+      },
+      {
+        "title": "Programming Methodologies -Workshop",
+        "date": "2021-06-17",
+        "venue": "Jyothi Engineering College",
+        "description": "Dr. Vinith R, Ms.Sobha Xavier,External event",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/105"
+      },
+      {
+        "title": "3 Day Web Development -Workshop",
+        "date": "2021-06-11",
+        "venue": "Jyothi Engineering College",
+        "description": "Sidharth P & Sidharth S Unnithan (S4 CS B),External event",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/104"
+      },
+      {
+        "title": "Introduction to Web Development -Workshop",
+        "date": "2020-11-14",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr. Ajin K J Microsoft Student Partner ,External event",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/103"
+      },
+      {
+        "title": "Introduction to Natural Language Processing",
+        "date": "2020-07-30",
+        "venue": "Jyothi Engineering College",
+        "description": "Dr. Sujitha Juliet, Assistant Professor, Department of Computer Science and Engineering, Karunya Institute of Technology and Sciences,External event",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/102"
+      },
+      {
+        "title": "Zettabyte and Beyond -Webinar",
+        "date": "2020-07-11",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr. Tomy A C Solution Architect Global Sales Engineering Hewlett Packard Enterprise,External event",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/101"
+      },
+      {
+        "title": "Webinar on Industrial Artificial Intelligence",
+        "date": "2020-06-23",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr. Mathew Joseph, Vice President of Apar Technologies Pvt Ltd,External event",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/100"
+      },
+      {
+        "title": "Bot a day",
+        "date": "2020-02-29",
+        "venue": "Jyothi Engineering College",
+        "description": "ICT Academy of Kerala, External event",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/99"
+      },
+      {
+        "title": "Google' Explore Machine Learning Workshop",
+        "date": "2019-08-28",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr. Sreerag R Nandan, Machine Learning facilitator GOOGLE AI, Internal event-Cse Students",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/98"
+      },
+      {
+        "title": "Workshop on Ethical Hacking",
+        "date": "2019-03-29",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr. Sai Satish ( Cyber security expert- CEO Indian Servers) ,External event",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/97"
+      },
+      {
+        "title": "LAN Gaming",
+        "date": "2019-02-23",
+        "venue": "Jyothi Engineering College",
+        "description": "Tharang Event-Technical Fest,External event",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/96"
+      },
+      {
+        "title": "Workshop on Project Documentation through LaTeX",
+        "date": "2019-02-15",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr. Dany Varghese, Internal event-Jyothi Students",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/95"
+      },
+      {
+        "title": "Evening Short term courses",
+        "date": "2018-11-14",
+        "venue": "Jyothi Engineering college",
+        "description": "Dr Vinith R & Mr Fepslin Athish Mon,Internal event-Cse Students",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/26"
+      }
+    ],
+    "logo": "/assets/professional-bodies/9b1e14c5c435a91c.png",
+    "contact": "csi@jecc.ac.in"
+  },
+  {
+    "source": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/professionalBodies//ISTE",
+    "about": [
+      "The Indian Society for Technical Education (ISTE) is the leading National Professional non-profit making society for the Technical Education System. ISTE chapter Jyothi Engineering College (KE 045 and KE 058) was established on 2005 and is an active chapter under ISTE Kerala Section. It consists of more than sixty faculty life members. And regularly conducts different types of programmes with the motto of Career and Personality Development of Teachers and Students. Faculty Chapter: KE 045 Student’s chapter: KE 058"
+    ],
+    "mission": [
+      "To formulate the general goals & responsibilities of technical education. To adjust curriculum & educational processes to changing conditions. To develop effective teachers & educational administrators. To improve instructional methods & practices & administrative usages. To enhance professional ideals & standards. To foster research as a function complementary to teaching. To cultivate fraternal spirit amongst the teachers, administrators, industrialists & professionals. To bring about effective linkage between technical institutions industry & society. To award honorary fellowships, Awards and Prizes, for furthering the objectives of Technical Education. To Prepare and Publish quality Resource material (Learning Materials and CDs) Degree Level Students."
+    ],
+    "vision": [
+      "Our vision for technical education is to establish clear goals and responsibilities, adapt curricula to evolving conditions, and develop educators and administrators equipped to foster innovation and high standards. We aim to cultivate a collaborative spirit among stakeholders, linking institutions with industry and society effectively. By promoting research and recognizing excellence, we seek to elevate professional standards and provide quality resources, ensuring that technical education not only meets but exceeds the demands of a dynamic global landscape."
+    ],
+    "team": [
+      {
+        "name": "Dr. Jose P Therattil",
+        "role": "Chairman ? ECE",
+        "image": "/assets/professional-bodies/2eb34d6c2f90f35e.png"
+      },
+      {
+        "name": "Ms.Drisya M K",
+        "role": "Student Chapter Coordinator ? ECE",
+        "image": "/assets/professional-bodies/061c1f9e894b06ce.png"
+      },
+      {
+        "name": "Ms.Nyni K A",
+        "role": "Faculty chapter coordinator ? MR",
+        "image": "/assets/professional-bodies/2e4f950a596bb432.png"
+      },
+      {
+        "name": "Ms. Jisha Akkara",
+        "role": "Committee members ? CE",
+        "image": "https://www.jecc.ac.in/Department/admin/uploads/professionalBodies/officeBearers/20230222220649_IMG_3998_(1).JPG"
+      },
+      {
+        "name": "Mr. Manikandan N. R.",
+        "role": "Committee members ? MR",
+        "image": "/assets/professional-bodies/3c2e3641d117c58d.png"
+      },
+      {
+        "name": "Dr. Saritha P",
+        "role": "Committee members ? ECE",
+        "image": "/assets/professional-bodies/6aec46e8314d5f4a.png"
+      },
+      {
+        "name": "Mr.SATHYA DEV D",
+        "role": "Committee members ? ME",
+        "image": "/assets/professional-bodies/89fbd1b617e8a040.png"
+      },
+      {
+        "name": "Ms. Aswathy Rajan",
+        "role": "Committee members ? EEE",
+        "image": "/assets/professional-bodies/10577e5d41a3f4c1.png"
+      },
+      {
+        "name": "Ms. Leeshma O. V",
+        "role": "Committee members ? AD",
+        "image": "/assets/professional-bodies/7f3e988fc1d0e17a.png"
+      },
+      {
+        "name": "Ms. Aparna Mohan",
+        "role": "Committee members ? CSE",
+        "image": "/assets/professional-bodies/36a77169e2528bc2.png"
+      },
+      {
+        "name": "Mr. Abhisek Sankar T",
+        "role": "Student Executive Members President ? EEE",
+        "image": "/assets/professional-bodies/671de5dd2f290993.png"
+      },
+      {
+        "name": "Ms. Gopika Arun Menon",
+        "role": "Vice president ? ECE",
+        "image": "/assets/professional-bodies/306de0513e893be8.png"
+      },
+      {
+        "name": "Mr. Joseph K Babu",
+        "role": "Secretary ? AD",
+        "image": "/assets/professional-bodies/f43ea4f69ff1a112.png"
+      },
+      {
+        "name": "T Harsha Ramesh",
+        "role": "Treasurer ? ECE",
+        "image": "/assets/professional-bodies/1c3898b83743c2ea.png"
+      },
+      {
+        "name": "Mr. Akshay Kumar R D",
+        "role": "Media Lead ? EEE",
+        "image": "/assets/professional-bodies/94658af50c156232.png"
+      },
+      {
+        "name": "Arjun Manikandan Nair",
+        "role": "Design & Content ? EEE",
+        "image": "/assets/professional-bodies/3fa7ffcf90d30844.png"
+      },
+      {
+        "name": "Mr. Kurian Andrews",
+        "role": "Department Representatives ? CE",
+        "image": "https://www.jecc.ac.in/Department/admin/uploads/professionalBodies/officeBearers/IMG_20260529_173055_-_Kuriyan_Andrews.jpg"
+      },
+      {
+        "name": "Ms. Jesna C J",
+        "role": "Department Representatives ? AD",
+        "image": "/assets/professional-bodies/e3add7ecd1c04317.png"
+      },
+      {
+        "name": "Ms. Surya Nandha",
+        "role": "Department Representatives ? EEE",
+        "image": "/assets/professional-bodies/56ac9ea1b5e92509.png"
+      },
+      {
+        "name": "Mr. Joyal Jose",
+        "role": "Department Representatives ? MR",
+        "image": "/assets/professional-bodies/f9c0a79a566a79cf.png"
+      },
+      {
+        "name": "Mr. George Thobias Manoj",
+        "role": "Department Representatives ? ECE",
+        "image": "/assets/professional-bodies/b6d87676f7b0b95d.png"
+      },
+      {
+        "name": "Vaishnav Krishna K",
+        "role": "Department Representatives ? ME",
+        "image": "/assets/professional-bodies/eccf63f154f894c0.png"
+      },
+      {
+        "name": "Joseph Varghese",
+        "role": "Department Representatives ? CSE",
+        "image": "/assets/professional-bodies/d2404fabddd8b1ed.png"
+      }
+    ],
+    "events": [
+      {
+        "title": "Ki CAD Workshop on PCB Design",
+        "date": "2026-09-23",
+        "venue": "EEE Seminar Hall",
+        "description": "A hands-on KiCad workshop on PCB design, introducing students to the process of creating circuit layouts and developing practical PCB design skills. The session focuses on taking ideas from concept to a real-world PCB design.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/303"
+      },
+      {
+        "title": "Engineering Solutions For Climate Action: Interbranch Quiz Competition",
+        "date": "2026-09-18",
+        "venue": "ECE Seminar Hall",
+        "description": "An inter-branch B.Tech quiz competition focused on engineering solutions for climate action. The event encourages students to explore sustainable technologies, renewable energy, innovation, and climate-related challenges while promoting awareness of the SDGs.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/302"
+      },
+      {
+        "title": "From Sensors To Smart Systems: ESP 32, NODEMCU and Raspberry Pi",
+        "date": "2026-09-16",
+        "venue": "DSP Lab",
+        "description": "A one-day workshop introducing participants to smart systems using ESP32, NodeMCU, and Raspberry Pi. The workshop provides practical exposure to sensors, embedded platforms, IoT concepts, and real-world smart system applications.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/301"
+      },
+      {
+        "title": "FPGA: Hands-On Digital Design Workshop",
+        "date": "2026-07-22",
+        "venue": "DSP Lab",
+        "description": "A one-day hands-on workshop on FPGA-based digital design, covering FPGA architecture, Verilog HDL coding, digital circuit design, simulation, and implementation on an FPGA board.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/300"
+      },
+      {
+        "title": "Technical Talk on Professional Ethics in Construction – A Foundation for Sustainable Development",
+        "date": "2025-02-14",
+        "venue": "S4 CE Classroom",
+        "description": "Er. Aswin P. Vijayan provided valuable insights into the ethical challenges faced in the construction sector and the significance of integrity, transparency, and accountability in engineering practices. Resource Person:Er. Aswin P. Vijayan ,LSGD, Chowannur Block Panchayath.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/285"
+      },
+      {
+        "title": "webinar on “Green Transportation”",
+        "date": "2024-12-31",
+        "venue": "Insight Hall,JECC",
+        "description": "The webinar on “Green Transportation,” organized by the Department of Civil Engineering in association with the ISTE chapter. Resource Person: Dr. Anitha Jacob Lecturer,MTI Thrissur",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/274"
+      },
+      {
+        "title": "Meet the Founder.A Design Thinking",
+        "date": "2024-08-24",
+        "venue": "TATA IIIC, Jyothi",
+        "description": "The \"Meet the Founder\" event offered an inspiring opportunity to students to connect one another and the Resource Person. Attendees participated in hands-on activities and gained valuable insights that sparked creativity and entrepreneurial spirit. Resource Person: Mr. Akshay Pradeep (Mentor and Trainer at De' Lead International, Investment Intern KSUM)",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/273"
+      },
+      {
+        "title": "“Eureka Idea pitching” Competition",
+        "date": "2024-10-02",
+        "venue": "Fablab,JECC",
+        "description": "Department of Mechatronics Engineering organized a “Eureka Idea pitching” competition in Association with Mechatronics Engineering Association (MESA), ISTE student chapter (KE 058), IEDC and E-cell JEC.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/272"
+      },
+      {
+        "title": "Talk on Career Opportunities for Civil Engineers",
+        "date": "2024-12-12",
+        "venue": "Insight Hall",
+        "description": "The Department of Civil Engineering, in association with the ISTE Student Chapter and the Civil Engineering Association (CEA), organized an insightful invited talk on Career Opportunities for Civil Engineers. Resource Person: Ms. Dency V. John Completions Engineer (Quality Management) at Balfour Beatty plc, UK.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/267"
+      },
+      {
+        "title": "Talk on MASTERING RESEARCH PUBLICATION AND FUNDING",
+        "date": "2025-02-01",
+        "venue": "Decennial hall",
+        "description": "A Talk on Mastering Research Publication and Funding was held on February 1, 2025 at Decennial Hall. The event aimed to provide insights into the essentials of publishing high- quality research and securing funding for academic and scientific projects. Resource Person:Dr. Basil Kuriachen, Assistant Professor, NIT Calicut.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/266"
+      },
+      {
+        "title": "One day workshop on \"TINKERCAD\"",
+        "date": "2024-09-26",
+        "venue": "TATA IIC",
+        "description": "ISTE Student Chapter in association with ECSA,IEDC and IIC conducted a one day workshop on \"TINKERCAD\". Resource Person: Mr. Jinesh KJ",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/231"
+      },
+      {
+        "title": ".The Department of Mechatronics Engineering, Jyothi Engineering College, Cheruthuruthy in association with ISTE & MESA organised a webinar on the topic \"Introduction to Robotics'' .",
+        "date": "2020-07-23",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource person:Mr. Akhil V. M., Researcher, Design & Innovation Centre, Department of Mechanical Engineering, NIT, Calicut.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/125"
+      },
+      {
+        "title": "A webinar was organized by ISTE student chapter and Department of Civil Engineering on ITS application under homogenous mixed traffic conditions.",
+        "date": "2020-08-06",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person:Dr Anusha S P Assistant professor, Dept of civil engineering CET",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/124"
+      },
+      {
+        "title": "A webinar was organized by ISTE student chapter and Department of Civil Engineering on 'An insight to transportation planning' .",
+        "date": "2020-07-09",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person: Dr. Harikrishnan M, Assistant professor, Dept of civil engineering, NIT Calicut.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/123"
+      },
+      {
+        "title": "A 3 day online STTP on State Of The Art Practices in Transportation Engineering from 10 th June 2020 to 12 th June 2020",
+        "date": "2020-06-10",
+        "venue": "Jyothi Engineering College",
+        "description": "First session: Multimodal Integration For metro Services Resource person:Mr Vivek E M, Transport Planner –RINA Consulting P A Mumbai . Second session: Transportation planning practices in Kerala and paradigm shift in the Covid scenario Resource person:Er Rijesh N, Deputy town planner, regional town planning office Ernakulum . Third session: Urban and transportation planning design of roads for quality of life Resource person:Dr A S Narasimha Murthy .Senior transportation engineer ,California . Fourth session : intelligent transportation systems Resource person: Er. Santhosh Kadavy, Manager IBI group AndraPradesh Fifth session : Fidic Contracts –Relevance In Modern Construction Management, Resource person: Dr Sunil Vasudevan Techno Legal Expert, Trivandrum . sixth session: Transport industry and opportunity Tesource person:Er Amegh Gopinath, Technical expert GIZ,Delhi",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/122"
+      },
+      {
+        "title": "Webinar on 'Anatomy of Drones' in association with ISTE Student Chapter and ECSA",
+        "date": "2020-08-08",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource person:Mr.Abhishek Anand,System Engineer,Infosys,Mysore",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/121"
+      },
+      {
+        "title": "Webinar on 'Introduction to Image Processing' in association with ISTE Student Chapter and ECSA",
+        "date": "2020-08-05",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource person:Mr.Nithin Thomas Abraham,Research Scholar,NIT Calicut",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/120"
+      },
+      {
+        "title": "Webinar on 'Civil Service after B. Tech' in association with ISTE Student Chapter and ECSA",
+        "date": "2020-07-25",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource person:Mr.Mithun Mohan,Enforcement officer in Employees Provident Fund Organisation under Ministry of Labour, Govt. of India",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/119"
+      },
+      {
+        "title": "Webinar on 'Demystifyimg Community Leadership' in assosiation with ISTE student Chapter and ECSA",
+        "date": "2020-07-04",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource person:Mr.Azharnaveed Khairdi,Senior System Engineer, ( Education, Training and Assessment Unit) - Oracle Track at Infosys Ltd",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/118"
+      },
+      {
+        "title": "Department of Electrical & Electronics Engineering in association with Indian Society for Technical Education (ISTE), Students Chapter of Jyothi Engineering college organized a webinar titled \"SMART GRID TECHNOLOGY AND ITS OPPORTUNITIES\" .",
+        "date": "2020-06-26",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person:Dr.Kumaravel S(Assistant Professor,Department of Electrical Engineering,National Institute of Technology,Calicut).",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/117"
+      },
+      {
+        "title": "The Department of Mechatronics Engineering in association with ISTE Student Chapter, conducted a webinar on “Modelling and Simulation”.",
+        "date": "2020-12-31",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person:Dr.R.M.KuppanChetty, Associate Professor – Centre for Robotics and Automation, Hindustan Institute of Technology and Science, Chennai .",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/116"
+      },
+      {
+        "title": "ISTE Student Chapter in association with Electronics & Communication Students Association (ECSA), Department of ECE conducted a Webinar on \" OPPORTUNITIES AND CHALLENGES IN 6G WIRELESS COMMUNICATIONS\" .",
+        "date": "2021-01-05",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person:Dr. Sridhar Iyer (Dean R&D, SGBIT, Belgavi Karnataka)",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/115"
+      },
+      {
+        "title": "A Lecture series on \"Cryptography and Number Theory\" was conducted by dept.of CSE in association with ISTE Student Chapter",
+        "date": "2021-12-04",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person: Dr.Vinod Pathari, Associate Professor, Dept of CSE, NIT Calicut,.Time: 9.30am-11.00am",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/114"
+      },
+      {
+        "title": "An online Technical Talk was organized on the topic “SMART CITIES”by Department Of Civil Engineering in association with ISTE Student Chapter",
+        "date": "2021-07-22",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person:Dr.K.Yogeswari, Associate Professor, B.S. Abdur Rahman Crescent Institute of Science and Technology",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/113"
+      },
+      {
+        "title": "An online Technical workshop was organized on the topic “CONCRETE MIX DESIGN” by Department Of Civil Engineering in association with ISTE Student Chapter",
+        "date": "2022-10-21",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person:Dr Jagadish Vengala, (Head, EDC & Innovation Centre Associate Professor, Department of Civil Engineering PVP Siddhartha Institute of Technology, Kanuru, Vijayawada)",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/112"
+      },
+      {
+        "title": "Technical Talk was organized on the topic “Traffic simulation: Development and Application’” by Department of Civil Engineering in association with ISTE Student Chapter.",
+        "date": "2022-11-18",
+        "venue": "Jyothi Engineering College",
+        "description": "Resourse person: Dr.Sreekumar M., Assistant professor, NIT Surathkal",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/111"
+      },
+      {
+        "title": "Technical Talk was organized on the topic “RECENT RESEARCH TRENDS IN INDUSTRIAL ROBOTICS” by Department Of Electronics and Communication in association with ISTE Student Chapter.",
+        "date": "2023-03-07",
+        "venue": "Jyothi Engineering College",
+        "description": "Resourse Person: Dr. C KARTHIK, Professor & HoD of Robotics and Automation, JECC",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/110"
+      },
+      {
+        "title": "One day workshop was organized on the topic “ROBOTICS as an Education Tool IN Engineering” by Department Of Electronics and Communication in association with ISTE Student Chapter.",
+        "date": "2022-10-21",
+        "venue": "Jyothi Engineering College",
+        "description": "Resourse person : Dr. Sreekanth Madhavan,CEO,Kabani Tech.,Palakkad",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/29"
+      },
+      {
+        "title": "Technical Talk was organized on the topic “Industrial Automation” by Department Of Robotics and Automation association with ISTE Student Chapter",
+        "date": "2022-12-21",
+        "venue": "Jyothi Engineering College",
+        "description": "Resourse Person: Mr. Sivanesan. P founder &amp; COO of Innovative Engineering Services, Chennai.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/28"
+      },
+      {
+        "title": "Technical Talk was organized on the topic “Career opportunities in Robotics” by Department Of Mechatronics Engineering association with ISTE Student Chapter",
+        "date": "2022-10-14",
+        "venue": "Jyothi Engineering College",
+        "description": "Resourse Person:Mr. Amith Raman., Founder & CEO of Inker Robotics, Thrissur.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/27"
+      }
+    ],
+    "logo": "/assets/professional-bodies/7463723e3e39a73f.png"
+  },
+  {
+    "source": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/professionalBodies/IE(1)-CE",
+    "about": [
+      "The Institution of Engineers (India), through its foundation, aims to advance the field of civil engineering and its practical applications. It facilitates the exchange of knowledge and ideas among its members and affiliated individuals, promoting continuous learning and innovation. By fostering a collaborative environment, IE(I) strives to uphold high standards in civil engineering practice and contribute to the development of sustainable infrastructure. This mission not only supports the professional growth of its members but also ensures that civil engineering plays a crucial role in addressing global challenges and improving quality of life worldwide."
+    ],
+    "mission": [
+      "The mission of IE(I) is to advance civil engineering and its applications through knowledge sharing and collaboration. We aim to facilitate the exchange of information and ideas among members and affiliated individuals, promoting innovation and excellence in the field. Our goal is to foster a community dedicated to continuous learning and development, ensuring the profession meets evolving challenges and societal needs."
+    ],
+    "vision": [
+      "IE(I)'s vision is to be a leading force in advancing civil engineering through innovation, knowledge exchange, and professional excellence. We envision a future where our members and affiliated professionals drive sustainable development, solve complex challenges, and shape infrastructure that enhances quality of life globally."
+    ],
+    "team": [
+      {
+        "name": "Ms Neeraja P G",
+        "role": "Institute Coordinator ? CE",
+        "image": "/assets/professional-bodies/d21a68617f3cd962.png"
+      },
+      {
+        "name": "ANNA JOSEPH",
+        "role": "DEPARTMENT COORDINATOR ? CE",
+        "image": "https://www.jecc.ac.in/Department/admin/uploads/professionalBodies/officeBearers/Anna_Joseph_CE.JPG"
+      }
+    ],
+    "events": [
+      {
+        "title": "Road Saftey Audit",
+        "date": "2024-12-17",
+        "venue": "Decennial Hall",
+        "description": "Technical Talk By Dr. Shaheem S.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/295"
+      },
+      {
+        "title": "World Habitat Day Celebration - 2024",
+        "date": "2024-10-02",
+        "venue": "EAB 407",
+        "description": "Design Innovation Exhibition for urban future",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/294"
+      },
+      {
+        "title": "Application of Virtual Reality in Civil Engineering",
+        "date": "2024-10-01",
+        "venue": "Insight Hall",
+        "description": "",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/293"
+      },
+      {
+        "title": "Webinar on “The Past,Present, and Future of Clean Energy Technologies: A Computational Perspective” on : A Computational Perspective”",
+        "date": "0000-00-00",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person: Dr. Siby Thomas, Postdoctoral Research Associate, Colorado School of Mines, USA",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/129"
+      },
+      {
+        "title": "Webinar on “Antennas in Biomedical Applications & MIMO Technology”",
+        "date": "2020-06-24",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person: Mr.Kartik Goyal, Application Engineer, Jyoti Electronics, Ahmedabad",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/128"
+      },
+      {
+        "title": "World Water Day Celebrated",
+        "date": "2022-03-23",
+        "venue": "Jyothi Engineering College",
+        "description": "Dr. Brijesh V. K, Assistant Professor, MES Ponnani College",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/127"
+      },
+      {
+        "title": "Conducted webinar on The use of Reclaimed Asphalt Pavement in road construction",
+        "date": "2022-12-06",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person : Dr Deepa S .Scientist. Pavement evaluation division CSIR – New Delhi",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/126"
+      },
+      {
+        "title": "A talk on \"Waste water\"",
+        "date": "2017-03-22",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person: Dr. P.M. Maheesan",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/35"
+      },
+      {
+        "title": "JUMANJI (Technical event)",
+        "date": "2019-02-24",
+        "venue": "Jyothi Engineering College",
+        "description": "",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/34"
+      },
+      {
+        "title": "52nd Engineer's Day Celebrations",
+        "date": "2019-09-25",
+        "venue": "Jyothi Engineering College",
+        "description": "Chief Guest: Shri.V.G.SHANKARANARAYANAN (Chairman, IE(I) Local chapter, Thrissur)",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/33"
+      },
+      {
+        "title": "Webinar On “Communication basics and Introduction to 5G”",
+        "date": "2021-05-29",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource person: Ms. Staji Wilson, Assistant System Engineer ,Tata Consultancy Services, Bengaluru",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/32"
+      },
+      {
+        "title": "Technicall Talk on Climate Change: An Environmental Quagmire",
+        "date": "2021-04-10",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person : Dr. Sandeep S, Senior Scientist-KFRI Peechi",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/31"
+      },
+      {
+        "title": "Poster Design Competition was held in connnection with World Habitat Day",
+        "date": "2022-10-07",
+        "venue": "Jyothi Engineering College",
+        "description": "",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/30"
+      }
+    ],
+    "logo": "/assets/professional-bodies/2005eb61d3dc181b.png"
+  },
+  {
+    "source": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/professionalBodies/IE(1)-CSE",
+    "about": [
+      "Institution of Engineers (India) - IE(I) Jyothi Engineering College Student Chapter (Computer Science and Engineering)",
+      "The objective of the student chapter is to nurture the capability of budding engineers in career enhancement, and helping them to integrate their acquired skills into the IT community. The mission of the IE (I) CS chapter is to develop highly competent professionals in the field of Computer science along with developing a sense of partnership amongst members. Institutional Membership No. IMI42 Total Number of members : 129"
+    ],
+    "mission": [
+      "The mission of IE(I) Jyothi Engineering College Student Chapter (Computer Science and Engineering) is to cultivate the skills of budding engineers for career advancement and integration into the IT sector. We aim to develop highly competent professionals in computer science while fostering a collaborative spirit among members. Our goal is to promote excellence in education, research, and industry engagement to meet the challenges of a digital era effectively."
+    ],
+    "vision": [
+      "The vision of IE(I) Jyothi Engineering College Student Chapter (Computer Science and Engineering) is to become a leading hub for nurturing future-ready engineers in computer science. We envision a community where members excel through innovation, collaboration, and continuous learning. By integrating theoretical knowledge with practical skills, we aim to inspire technological advancements and contribute meaningfully to the IT industry and society at large."
+    ],
+    "team": [
+      {
+        "name": "Ms. Ninu Francis",
+        "role": "Faculty Advisor ? CSE",
+        "image": "/assets/professional-bodies/dca53e246a19aa30.png"
+      },
+      {
+        "name": "Arun Krishnadas",
+        "role": "Student Branch President ? CSE",
+        "image": "/assets/professional-bodies/408157642f5459b4.png"
+      },
+      {
+        "name": "Sneha P S",
+        "role": "Vice President ? CSE",
+        "image": "/assets/professional-bodies/d41984a84188b89d.png"
+      },
+      {
+        "name": "Vishnu K",
+        "role": "Secretary ? CSE",
+        "image": "https://www.jecc.ac.in/Department/admin/uploads/professionalBodies/officeBearers/Vishnu_K._jpg"
+      },
+      {
+        "name": "Naveen Wilson",
+        "role": "Vice Secretary ? AD",
+        "image": "https://www.jecc.ac.in/Department/admin/uploads/professionalBodies/officeBearers/Document_from_Ninu_Francis.png"
+      },
+      {
+        "name": "Adarsh S",
+        "role": "Treasurer ? CSE",
+        "image": "/assets/professional-bodies/405263d2ae39b15d.png"
+      },
+      {
+        "name": "Dhayal K B",
+        "role": "Joint Treasurer ? CSE",
+        "image": "/assets/professional-bodies/a10eb90b7bf2a66b.png"
+      },
+      {
+        "name": "Martha Vincy",
+        "role": "PRO ? CSE",
+        "image": "/assets/professional-bodies/7b724714ab8eaf57.png"
+      },
+      {
+        "name": "Riya Rens",
+        "role": "Joint PRO ? CSE",
+        "image": "/assets/professional-bodies/89d0cdb00555dc26.png"
+      }
+    ],
+    "events": [
+      {
+        "title": "One Day Workshop on “Zero Trust Architecture : Cloud Security”",
+        "date": "2025-01-10",
+        "venue": "Decennial Hall",
+        "description": "Department of Computer Science & Engineering and Institute of Engineers(India) CSE Student chapter organized a one day workshop on “Zero Trust Architecture” on 10th January 2025, conducted by Mr. Jyothish K, Technical Lead from Zscaler Inc. The main objective of the session was to familiarize us with basic cyber security concepts and to make us understand about the enormous opportunities in the field of cyber security . security analysis. Overall, the workshop was a great learning experience. It gave us a solid foundation in using Wireshark and Nmap for cyber security purposes. The session was well-structured, and the hands-on activities helped us gain practical knowledge of network security tools.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/259"
+      },
+      {
+        "title": "Entrepreneurship Success Stories Social Media Challenge",
+        "date": "2024-11-01",
+        "venue": "Online",
+        "description": "The \"Entrepreneurship Success Stories\" Social Media Challenge, organized by E-Cell JEC and proudly sponsored by the Institution of Engineers, India (IEI), showcased real- world success stories in engineering entrepreneurship. Using the hashtag #BehindTheSuccess, this LinkedIn and Instagram campaign celebrated impactful journeys of innovation, resilience, and community contributions from engineering students.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/258"
+      },
+      {
+        "title": "Illuminate Workshop",
+        "date": "2004-12-18",
+        "venue": "Decennial Hall",
+        "description": "The Illuminate Workshop, organized by E-Cell Jyothi Engineering College in collaboration with E-Cell IIT Bombay and IEDC, proudly sponsored by CSI, IEI and ISTE of Jyothi Engineering College, was held on 18th December 2024 to foster entrepreneurial skills and ignite a passion for innovation among students. The event was made possible through sponsorship support from CSI, IEI, ISTE, and IEDC which enabled us to enhance the overall participant experience.The workshop featured engaging sessions led by experienced entrepreneurs and startup experts who provided valuable insights into business modelling, startup ideation, and problem-solving strategies. ILLUMINATE Participants enjoyed a full-day interactive program, which included hands-on activities such as business model canvas exercises, case studies, and networking opportunities with the speaker and mentors. Each attendee received a startup kit, lunch, and a certificate of participation from E-Cell IIT Bombay, enhancing the workshop experience.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/257"
+      },
+      {
+        "title": "Hackathena 2024",
+        "date": "2024-04-06",
+        "venue": "College auditorium",
+        "description": "Computer Engineering Students Association (CESA), CSE Department & IEI CSE organised ‘HackAthena 2024’, a 3-day national level hackathon, that commenced at 10:00 am on 6th April 2024. The hackathon lasted for a duration of 48 hours and witnessed the participation of 17 teams with a team size of 2 to 4 members. The event was provided with 3 themes-Road Safety, Health Tech and Open Hack.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/256"
+      },
+      {
+        "title": "TinkHerHack 2.0 HACKATHON",
+        "date": "2024-03-02",
+        "venue": "College auditorium",
+        "description": "TinkerHerHack 2.0, a women-only hackathon, was conducted by TinkerHub-Jec and the TinkerHub Foundation on March 2nd and March 3rd, 2024, in the college auditorium. The event was sponsored by clubs such as IEDC, IIC, IEI, CSI, and AIDA of our college. The primary aim of the event was to encourage the involvement of women techies in the field and provide them with an experience in hackathons.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/255"
+      },
+      {
+        "title": "DESIGNATHON- Poster Making Competition : Theme :ORUMA",
+        "date": "2024-08-17",
+        "venue": "CSE classrooms",
+        "description": "In alignment with the nationwide celebration with National Anti Ragging day, IEI CSE organized a poster design competition on the theme \"Oruma\".",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/254"
+      },
+      {
+        "title": "SESSION ON \"HOW TO CRACK GATE 2024\"",
+        "date": "2023-08-14",
+        "venue": "Decennial Hall",
+        "description": "IEI CSE student chapter hosted an orientation session for all final year students on \"how to crack GATE 2024\" at decennial hall on 14th August, 2023.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/253"
+      },
+      {
+        "title": "Career guidance session “Career Blueprint”",
+        "date": "2023-09-30",
+        "venue": "Decennial hall",
+        "description": "On September 30, 2023, a career guidance session “Career Blueprint” for S3 CSE students was hosted under the NDLI Club in association with IE(I) Student Chapter of CSE department at the decennial hall. The session was started at 1.30 pm and it was led by Sneha C Shaji, S7 CSE B student.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/252"
+      },
+      {
+        "title": "Placement Orientation Programme",
+        "date": "2023-10-14",
+        "venue": "Online Platform",
+        "description": "An online Placement Orientation Programme for S7 Computer Science students in association with IE(I) Student Chapter of CSE Department was held on 14th October 2023 at 8.30 PM. Mr. Mathew Kurian from Manifold Institute of Technical Education led the session. Around 80 participants including the students and parents attended the meeting using the link https://tinyurl.com/y2cwreu2.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/251"
+      },
+      {
+        "title": "Keyboard Challenge - Typing competition",
+        "date": "2023-10-27",
+        "venue": "CC1 and CC2",
+        "description": "On October 27, 2023, the computing centres 1 and 2 (CC1 and CC2) at our institution were buzzing with excitement. The occasion was a special typing competition event organized by Mulearn@JECC and the Institution of Engineers (India) - Student Chapter of the Computer Science Department. The event was aimed at assessing and enhancing the typing speed and accuracy of the students, while fostering a spirit of friendly competition.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/250"
+      },
+      {
+        "title": "Session on the topic “Introduction to Blockchain”",
+        "date": "2023-03-14",
+        "venue": "Advanced Network lab, CSE Dept.",
+        "description": "NDLI CLUB in association with Institution of Engineers (India) Student Chapter of Computer Science & Engineering department, Jyothi Engineering College, Cheruthuruthy had conducted a technical session on the topic “Introduction to Blockchain” for the students of S4 and S6 on 14th March 2023 from 2.00 to 3.00 pm in the Advanced Network lab, CSE Dept. The session started with an opening remark by the Head of the Department Dr. Saju P John. He extended warm welcome to all the staff, participants, the Resource Persons Mr. Deo Saju & Mr. Sidarth P, S8 CSE students to the event. After that, the session on the topic “Introduction to Blockchain” started. The session was well organized and executed by the speakers.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/249"
+      },
+      {
+        "title": "“The What, Why and How of Cyber Security”",
+        "date": "2020-02-19",
+        "venue": "Jyothi Engineering College",
+        "description": "The Department of Computer Science & Engineering and CESA (Computer Engineering Students Association) in association with IE(I) Student chapter conducted a technical talk on “The What, Why and How of Cyber Security” on 19th February 2020 by Mr. Siddharth Muralee (Team Lead, teambi0s). A total of 43 students from 2nd and 3rd year CSE attended the meeting. During his lecture Mr. Siddharth explained about different areas of Cyber Security. He also talked about Capture the Flag (CTF) contest that is happening in Cyber Security, which is a good platform for Cyber Security enthusiasts.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/138"
+      },
+      {
+        "title": "Introduction to Microservices",
+        "date": "2020-06-30",
+        "venue": "Jyothi Engineering College",
+        "description": "The Institute of Engineers (India) student chapter and Computer Engineering Students’ Association (CESA) of Computer Science and Engineering department of Jyothi engineering college was organized a webinar on Introduction to Microservices on 30th June 2020 from 07.00pm to 08.00pm (IST) through Google Meet Platform. Ms. Malini Bhaskaran (Senior Software Development Engineer, Intel Corporation, Santa Clara, CA) handled the webinar. Over 193 registrations,158 participants attended the webinar from various part of the globe.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/137"
+      },
+      {
+        "title": "Machine Learning towards Deep Learning",
+        "date": "2020-07-20",
+        "venue": "Jyothi Engineering College",
+        "description": "The Institute of Engineers (India) student chapter and Computer Engineering Students’ Association (CESA) of Computer Science and Engineering department of Jyothi engineering college jointly organized a webinar on Machine Learning towards Deep Learning on 20th July 2020 from 05.30pm to 06.30pm (IST) through Google Meet Platform. Dr. J Anitha (Assistant Professor, Dept of Computer Science & Engineering, Karunya Institute of Technology and Sciences) handled the webinar. Over 180 registrations,145 participants attended the webinar from various part of the globe.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/136"
+      },
+      {
+        "title": "“Building Digital Businesses with Open Source”",
+        "date": "2021-06-05",
+        "venue": "Jyothi Engineering College",
+        "description": "The CESA in association with the IE(I) student chapter of CSE department of Jyothi Engineering College organized an interaction on the topic “Building Digital Businesses with Open Source” in online mode for the students, scholars and teaching faculties on 05th June 2021, Saturday. Mr. Arun Ravindran, Senior Product Manager, Unisys India, Bangalore was the resource person.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/135"
+      },
+      {
+        "title": "“Communications basics & Introduction to 5G”",
+        "date": "2021-05-29",
+        "venue": "Jyothi Engineering College",
+        "description": "As part of World Telecommunication and Information Society Day, 17th May, 2021 the IEI student chapters of CSE & ECE departments of Jyothi Engineering College organized an interaction on the topic “Communications basics & Introduction to 5G” in online mode for the students, scholars and teaching faculties on 29th May 2021, Saturday.Ms. Staji Wilson, Assistant System Engineer, Tata Consultancy Services, Bengaluru was the resource person.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/134"
+      },
+      {
+        "title": "54th Engineers’ Day Celebrations",
+        "date": "2021-09-18",
+        "venue": "Jyothi Engineering College",
+        "description": "54th Engineers’ Day Celebrations at Jyothi Engineering College, Thrissur (IM142) was organised by IEI Student Chapter – Computer Science & Engineering on 18th September 2021 at 10.00 AM through google meet with around 100 participants.Prof. K.V.Varkey Pattimattom Former Managing Director of Hindustan Antibiotics Ltd, Pune was the resource person. He delivered an Expert Talk on the Theme “Engineers for Skill Development & Employment in Combating COVID”. The speaker for the day inaugurated the event and pointed out the future possibilities of work and skill bridges, skill Development strategy and opportunity for India and Indians in the changing times under COVID Scenario.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/133"
+      },
+      {
+        "title": "online poster design competition",
+        "date": "2021-09-15",
+        "venue": "Jyothi Engineering College",
+        "description": "An online poster design competition was held in our college on 15.09.2021 as part of 54th Engineers’ Day Celebrations organized by IE(I) in association with department of Computer Science & Engineering on 18th September,2021. The theme for the competition was “Engineers for Skill Development & Employment in Combating COVID”.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/132"
+      },
+      {
+        "title": "Tharang",
+        "date": "2022-04-29",
+        "venue": "Jyothi Engineering College",
+        "description": "Tharang , one of the largest Techno Cultural Fests conducted annually by the students of Jyothi Engineering College, Thrissur was hosted on 29th and 30th of April, 2022 at college campus. Two events, Code 2 Duo and Ghost Files were conducted by Computer Science & Engineering department during Tharang’22 under the banner of Institution of Engineers (India) CSE Student chapter.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/131"
+      },
+      {
+        "title": "“Introduction to Python Programming”",
+        "date": "2022-05-25",
+        "venue": "Jyothi Engineering College",
+        "description": "NDLI CLUB in association with Institution of Engineers (India) Student Chapter of Computer Science & Engineering department, Jyothi Engineering College, Cheruthuruthy had conducted a technical session on the topic “Introduction to Python Programming” for the students of S2, S4 and S6 on 25th May 2022 from 10-11am. Mr. Anil Antony, Assistant Professor, Computer Science & Engineering was the resource person.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/130"
+      },
+      {
+        "title": "Webinar session on \" Fiesta Hacktober 2022\"",
+        "date": "2022-10-04",
+        "venue": "Jyothi Engineering College",
+        "description": "Need for open-source contribution-Git and GitHub was held in the online Google platform by Muhammed Ajmal M, S6 CSE B, currently undertaking the role as the Tech Lead",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/36"
+      }
+    ],
+    "logo": "/assets/professional-bodies/2dd36f1dda78ceb6.png"
+  },
+  {
+    "source": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/professionalBodies/IE(1)-ECE",
+    "about": [
+      "Institution of Engineers (India) - IE(I) Jyothi Engineering College Student Chapter (Electronics and Communication Engineering)",
+      "The objectives for which IE(I) constituted are To provide the strongest possible professional focus on various areas related to electronics and communication engineering. To facilitate recent ideas and trends in electronics and communication engineering. Encouraging and promoting a high standard of qualification, competence, and knowledge. Institutional Membership No. IMI42 Total Number of members: 31"
+    ],
+    "mission": [
+      "The mission of IE(I) Jyothi Engineering College Student Chapter (Electronics and Communication Engineering) is to provide a robust professional platform focusing on all aspects of electronics and communication engineering. We aim to foster innovation by facilitating the exchange of recent ideas and trends. Our goal is to uphold high standards of qualification, competence, and knowledge, preparing members to excel in their careers and contribute effectively to the field."
+    ],
+    "vision": [
+      "The vision of IE(I) Jyothi Engineering College Student Chapter (Electronics and Communication Engineering) is to be a pioneering force in advancing electronics and communication engineering. We aspire to cultivate a community of skilled professionals who lead innovation and technological advancements. By promoting excellence in education, research, and industry practices, we aim to address global challenges and contribute significantly to the development of cutting-edge technologies for societal benefit."
+    ],
+    "team": [
+      {
+        "name": "Neethu Rose Thomas",
+        "role": "Department Coordinator ? ECE",
+        "image": "/assets/professional-bodies/4f041acead2be1d4.png"
+      },
+      {
+        "name": "ANJALI K",
+        "role": "Convener ? ECE",
+        "image": "/assets/professional-bodies/526d2af3bc9b3043.png"
+      }
+    ],
+    "events": [
+      {
+        "title": "ALUMNI INTERACTION ON",
+        "date": "2025-03-01",
+        "venue": "INSIGHT HALL",
+        "description": "Alumni Interaction on the Topic: “ Emerging Technologies & Industry 4.0: Transforming the Future of Work” The Department of Electronics and Communication Engineering (ECE) in association with IEI (EC), ECSA, IEDC & IIC organized an Alumni Interaction Session on March 1, 2025. This session aimed to bridge the gap between alumni and current students by providing insights into emerging technologies and industry demands.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/276"
+      },
+      {
+        "title": "IDEATHON 2025",
+        "date": "2025-02-28",
+        "venue": "DSP LAB",
+        "description": "The Department of Electronics and Communication Engineering, in association with IEI (EC), ECSA, IEDC, & IIC successfully organized IDEATHON 2025: Engineering the Impossible on February 28, 2025. This event aimed to provide a platform for students to showcase their creativity, critical thinking, and problem-solving skills by working collaboratively on innovative ideas.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/275"
+      },
+      {
+        "title": "ENGINEERS' DAY",
+        "date": "2024-09-07",
+        "venue": "DECENNIAL HALL",
+        "description": "Engineers’ Day - Inaugurated by Dr. Sojan Lal (Professor, Rajagiri School of Engineering & Technology & IEI State Committee Member) under the banner of ECE dept and IEI (EC) On September 7, 2024, the Department of Electronics and Communication Engineering, in association with the Institution of Engineers (India) (IEI), the Innovation and Entrepreneurship Development Cell (IEDC), and the Institution’s Innovation Council (IIC), proudly organized a vibrant Engineer's Day celebration at the Decennial Hall.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/245"
+      },
+      {
+        "title": "Quizard - A Quiz competition",
+        "date": "2024-09-06",
+        "venue": "Scientific Computing Lab",
+        "description": "On September 6, 2024, the Department of Electronics and Communication Engineering (ECE), in collaboration with the Institution of Engineers (India) (IEI), hosted an exciting quiz competition named \"Quizard\" at the Scientific Computing Lab. This event was designed to celebrate Engineer's Day and to challenge and enhance the participants’ knowledge in electronics and Technology.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/244"
+      },
+      {
+        "title": "Webinar On “Tips to crack Campus Recruitments”",
+        "date": "2020-07-27",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person: Mr.Nandan S, Assistant Professor, Dept of ECE, LBS Institute of Technology for women",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/143"
+      },
+      {
+        "title": "Webinar on “The Past,Present, and Future of Clean Energy Technologies: A Computational Perspective”",
+        "date": "2020-07-21",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person: Dr. Siby Thomas, Postdoctoral Research Associate, Colorado School of Mines, USA",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/142"
+      },
+      {
+        "title": "Webinar on “Antennas in Biomedical Applications & MIMO Technology”",
+        "date": "2020-06-24",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person: Mr.Kartik Goyal, Application Engineer, Jyoti Electronics, Ahmedabad",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/141"
+      },
+      {
+        "title": "52nd Engineer's Day Celebrations",
+        "date": "2019-09-25",
+        "venue": "Jyothi Engineering College",
+        "description": "Chief Guest: Shri.V.G.Shankaranarayanan (Chairman, IE(I) Local chapter, Thrissur).",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/140"
+      },
+      {
+        "title": "Webinar On “Communication basics and Introduction to 5G”",
+        "date": "2021-05-29",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person: Ms. Staji Wilson,Assistant System Engineer,Tata Consultancy Services, Bengaluru.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/139"
+      },
+      {
+        "title": "A talk on \"Waste water\"",
+        "date": "2017-03-22",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person: Dr. P.M. Maheesan",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/40"
+      },
+      {
+        "title": "JUMANJI(Technical event)",
+        "date": "2019-02-24",
+        "venue": "Jyothi Engineering College",
+        "description": "",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/39"
+      }
+    ],
+    "logo": "/assets/professional-bodies/afac3807c766b8d8.png"
+  },
+  {
+    "source": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/professionalBodies/IE(1)-EEE",
+    "about": [
+      "Institution of Engineers (India) - IE(I) Jyothi Engineering College Student Chapter (Electrical & Electronics Engineering)",
+      "The aim and objective, for which the IEI constituted, are to promote the general advancement of Electrical Engineering and their applications and to facilitate the exchange of information and ideas on those subjects, amongst the members and the persons attached to the Institution. Institutional Membership No. IMI42"
+    ],
+    "mission": [
+      "The mission of IE(I) Jyothi Engineering College Student Chapter (Electrical & Electronics Engineering) is to advance the field through knowledge exchange and practical applications. We aim to foster a community where members excel in understanding and implementing electrical engineering principles. By promoting innovation and collaboration, we prepare future engineers to contribute effectively to industry and society, ensuring sustainable development and technological progress."
+    ],
+    "vision": [
+      "The vision of IE(I) Jyothi Engineering College Student Chapter (Electrical & Electronics Engineering) is to lead the forefront of electrical engineering innovation and application. We aspire to cultivate a community of forward-thinking engineers who drive technological advancements and sustainable solutions. By fostering creativity, collaboration, and excellence in education, we aim to shape the future of electrical and electronics engineering, addressing global challenges and improving quality of life."
+    ],
+    "team": [],
+    "events": [
+      {
+        "title": "One Day Industrial Visit",
+        "date": "2025-03-01",
+        "venue": "Malanad Cooperative Tea Factory, Vagamon, Idukki (D), Kerala",
+        "description": "The industrial visit to the Malanad Cooperative Tea Factory in Vagamon on 01-03- 2025, at 2:00 PM was organized by EEE department in association with the IEI Students Chapter of the EEE Department and the Institution Innovation Council (IIC) of Jyothi Engineering College. A total of 41 members (39 Students and 2 Faculty) took part in this visit. The visit aimed to provide students with practical exposure to industrial processes and operations, especially focusing on the electrical systems involved in tea production.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/292"
+      },
+      {
+        "title": "Guest Lecture on “IEI STUDENT CHAPTER - Scope & its Opportunities”",
+        "date": "2024-09-09",
+        "venue": "Decennial Hall",
+        "description": "The IEI Students Chapter, Electrical and Electronics Engineering (EEE) Department of Jyothi Engineering College, Thrissur organized a guest lecture on \"IEI Student Chapter - Scope & Its Opportunities\" on Monday, 09th September 2024. The lecture aimed to provide students with a comprehensive understanding of the Institution of Engineers India (IEI) Student Chapter and the various opportunities it presents for their academic and professional growth. The lecture detailed the various activities and initiatives available through the IEI Student Chapter, including seminars, workshops, conferences, and industrial visits, specifically tailored to enhance the knowledge and skills of Engineering students. The speaker discussed the long- term career benefits of being actively involved in the IEI Student Chapter, including enhanced employability, leadership development, and staying updated with the latest technological advancements in the field of Engineering. All S3 & S5 students of Electrical and Electronics Department had participated in this lecture.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/291"
+      },
+      {
+        "title": "Inauguration of IEI Students Chapter",
+        "date": "2024-09-09",
+        "venue": "Decennial Hall",
+        "description": "The Institution of Engineers (India) Student's Chapter of Electrical and Electronics Engineering Department, Jyothi Engineering College, Thrissur, Kerala was inaugurated on Monday 09th September 2024, in the presence of all the student members and Staff under the announcement of honourable Chief Guest. The Chapter Code is 679531/JEC/EE. A total of 50 students of second and third-year, Electrical and Electronics Engineering were enrolled as members of this Chapter. Chief Guest Mr. Thomas John V., Chairman-IEI Local Centre, Thrissur declared the opening of Students Chapter. Dr. Jenson Jose / HoD EEE delivered the welcome address for the event. The Presidential Address was given by Rev. Fr. Dr. Jose Kannampuzha, Academic Director, who presided over the event. In the speech, he spoke about the vision and mission of the IEI Students Chapter and how it aligns with the broader goals of the institution. Moreover, encouraged the students to actively participate in the chapter's activities and make the most of the opportunities it would offer. This event was followed by the ceremonial lighting of the lamp. The dignitaries on the dais participated in this auspicious ceremony. As part of the inauguration, the certificate was hand over by the Chairman to the Head of the Department Dr. Jenson Jose and IEI Student Chapter Faculty Adviser Mr. Navin Sam D. As a token of appreciation and gratitude, the Chief Guest was honoured with a memento by Dr. Jose P. Therattil, Principal. The highlight of the event was the Inauguration Speech by the Chief Guest, Mr. Thomas John V, Chairman of IEI local centre Thrissur. Mr. Benjo Benny, S3 EEE, Convenor- IEI Student Chapter, expressed heartfelt gratitude to all the dignitaries, faculty members, students, and staff who played a crucial role in the successful organization of the inauguration. Finally with the National Anthem the event concluded by 4.00 PM.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/290"
+      },
+      {
+        "title": "POWER QUIZ 2024",
+        "date": "2024-09-26",
+        "venue": "EEE Class Room (S3, S5, S7)",
+        "description": "IEI Students Chapter, EEE Department of Jyothi Engineering College in association with KSEB Officers Association has conducted a Quiz event “Power Quiz 2024”, on 26th September 2024. All the students of EEE Department actively participated in the competition. Jifin K R of S3 EEE got First Prize and Salin P S of S3 EEE received the Second Prize. Mr. Rajendran ER from KSEB distributed the prizes to the winners.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/289"
+      },
+      {
+        "title": "Royal Charter Day Celebration- 2024",
+        "date": "2024-09-09",
+        "venue": "Decennial Hall",
+        "description": "IEI Students Chapter, Department of Electrical and Electronics Engineering of Jyothi Engineering College has decided to celebrate the Royal Charter Day on 9 th September 2024. All the members of the Thrissur local centre were invited for celebration. The Chairman of Thrissur Local Centre Mr. Thomas John V. highlighted the history and the significance of Royal Charter Day. All the faculties and the students of Electrical and Electronics Engineering department participated in the event.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/288"
+      },
+      {
+        "title": "Three Day Workshop “ Personal Development through Heartfulness”",
+        "date": "2025-02-11",
+        "venue": "Tata Jyothi IIIC",
+        "description": "The IEI Students Chapter of the EEE Department at Jyothi Engineering College, in association with the Institution’s Innovation Council, successfully conducted a three-day workshop titled “Personal Development through Heartfulness” from 11th to 13th February 2025. This workshop was designed to help students cultivate inner balance, emotional resilience, and self-awareness through heartfulness practices. The sessions were led by Mr. Ravikumar, a certified Heartfulness Trainer from the Hyderabad Headquarters, who guided participants through various techniques of meditation, relaxation, and mindfulness. He emphasized the importance of self-discipline, stress management, and inner harmony in personal and professional life. The interactive nature of the workshop allowed students to engage in practical exercises, discussions, and guided meditation sessions, enabling them to experience the benefits of heartfulness firsthand. All members of the IEI Student Chapter, EEE Department actively participated in the event, making it a highly enriching and transformative experience. The workshop provided students with valuable tools to enhance their mental well-being, focus, and overall personal growth, fostering a positive and mindful approach to daily life.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/287"
+      },
+      {
+        "title": "Seminar on \"Design of All terrain Electric vehicle for Military Applications\"",
+        "date": "2024-09-26",
+        "venue": "Tata Jyothi IIIC",
+        "description": "IEI Students Chapter, EEE Department of Jyothi Engineering College in association with Institutions Innovation Council, organized a seminar on the title “Design of All terrain Electric vehicle for Military Applications\" on 24th September 2024. All the members of IEI Student Chapter, EEE Department attended the seminar. Mr. Mayank Arora, CEO & Founder, Capabl (from Elite Techno Groups) was the resource person for this event. IEI members got motivated innovate and to design their own prototype after attending this seminar.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/286"
+      },
+      {
+        "title": "3 Day - Hand on training on “ Power Electronics With Control System Modules”",
+        "date": "2018-01-17",
+        "venue": "Jyothi Engineering College",
+        "description": "conducted by VI Solutions and National Instruments",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/157"
+      },
+      {
+        "title": "Engineers Day celebration",
+        "date": "2017-09-15",
+        "venue": "Jyothi Engineering College",
+        "description": "Chief Guest : Prof. Dr. Gagadanand G.Delivered the Engineers Day address on the theme ‘Role of Engineers in Developing India’",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/156"
+      },
+      {
+        "title": "Expert Talk on \"Microgrid and Renewable Energy Systems Energy Systems”",
+        "date": "2017-06-29",
+        "venue": "Jyothi Engineering College",
+        "description": "Resouce Person : Dr. Kumaravel S. Asst. Professor, NIT Calicut",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/155"
+      },
+      {
+        "title": "Expert Talk on \"Applications of Internet of Things in Electrical Engineering\"",
+        "date": "2018-11-09",
+        "venue": "Jyothi Engineering College",
+        "description": "Reource Person : Er. Thomas Sabu Founder and CEO, Neo Green Labs Cochin",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/154"
+      },
+      {
+        "title": "Two day Training Program on ‘Power Electronics And Control Using DSpace Software”",
+        "date": "2018-10-12",
+        "venue": "Jyothi Engineering College",
+        "description": "Reosurce Person : Dr. Pratheesh K.J Associate Professor. Vidya Engg. College.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/153"
+      },
+      {
+        "title": "Engineers Day celebration",
+        "date": "2021-10-18",
+        "venue": "Jyothi Engineering College",
+        "description": "Chief Guest : Mr. Thomas Tharian, Former General Manager, Materials Liquid Propulsion System Centre, ISRO, Trivandrum",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/42"
+      },
+      {
+        "title": "Conducted a Workshop titled Industrial Automation",
+        "date": "2022-11-11",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person : Mr.RAMADASSAN V NAIR ( MAXWELL ENGINEERS ACADEMY Thrissur",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/41"
+      }
+    ],
+    "logo": "/assets/professional-bodies/79458952dd69c1d5.png"
+  },
+  {
+    "source": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/professionalBodies/IE(1)-ME",
+    "about": [
+      "Institution of Engineers (India) - IE(I) Jyothi Engineering College Student Chapter (Mechanical Engineering)",
+      "Impart information to the students and the academia regarding the latest in engineering and technology. This is done to help beyond the syllabus learning and provoke further creativity and exploration in the field of engineering. Seminars paper presentations and industrial visits are promoted to go beyond the walls of the educational institutions, reach out to society, find out the needs of the industry and fine tune all learning to meet such requirements. The chapter also holds the view that such exposure will encourage research and development activities beneficial to all. As an institution this college encourages the existence of such a chapter as it helps to mould the technocrats of tomorrow to become responsible citizens of tomorrow. Institutional Membership No. IMI42 Total Number of members : 83"
+    ],
+    "mission": [
+      "The mission of IE(I) Jyothi Engineering College Student Chapter (Mechanical Engineering) is to foster comprehensive learning beyond the curriculum, promoting creativity and exploration in engineering. We aim to inform students and academia about the latest advancements in engineering and technology through seminars, paper presentations, and industrial visits. By bridging academia with industry needs, we inspire research and development initiatives that contribute to societal and industrial progress, preparing students to be competent and responsible future technocrats."
+    ],
+    "vision": [
+      "The vision of IE(I) Jyothi Engineering College Student Chapter (Mechanical Engineering) is to be a beacon of innovation and excellence in mechanical engineering education and practice. We aspire to cultivate a community of forward-thinking engineers who drive technological advancements and contribute meaningfully to society. By promoting interdisciplinary collaboration, cutting-edge research, and industry integration, we aim to empower students to solve global challenges, innovate sustainably, and lead in the evolving field of mechanical engineering."
+    ],
+    "team": [],
+    "events": [
+      {
+        "title": "Alumni talk on \"FROM IDEA TO IMPACT: NAVIGATING THE JOURNEY OF ENTREPRENEURSHIP\"",
+        "date": "2024-12-17",
+        "venue": "INSIGHT HALL, JECC",
+        "description": "The IE(I) - Mechanical Engineering Chapter, JECC, organized an Alumni cum Entrepreneurship Talk on 17th December 2024, at the Insight Hall, JECC. The event featured Er. Jose Sunny Kattukaran, Chairman of KATPENTER Construction and Interior Company, as the resource person. Er. Jose, an esteemed alumnus from the 2010-2014 Mechanical Engineering batch, shared his inspiring journey and valuable entrepreneurial insights with the attendees. Approximately 40 students from the second and third year of Mechanical Engineering participated in the program. The talk focused on the challenges, opportunities, and rewards of entrepreneurship, providing a practical perspective to aspiring engineers interested in venturing into business. Er. Jose Sunny Kattukaran elaborated on his professional experiences, including the strategies he adopted to establish and grow his enterprise. He also discussed the significance of innovation, adaptability, and persistence in achieving entrepreneurial success. The session was interactive, with students engaging in a lively Q&A segment to seek advice and clarify their doubts. Feedback from the attendees was overwhelmingly positive. Students appreciated the practical knowledge and motivational aspects of the talk, emphasizing its relevance to their future career aspirations. The session not only inspired the students but also encouraged them to explore entrepreneurial opportunities within the engineering domain. The event concluded with a vote of thanks, acknowledging the resource person's valuable contributions and the efforts of the organizers. The Alumni cum Entrepreneurship Talk was a significant step towards fostering a culture of innovation and entrepreneurship among students at JECC.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/284"
+      },
+      {
+        "title": "Workshop on \"AUTOMOTIVE ENGINE SYSTEMS\"",
+        "date": "2024-08-30",
+        "venue": "TATA-IIIC, JECC",
+        "description": "The IE(I) - ME Chapter, JECC, successfully organized a one-day workshop on \"Automotive Engine Systems\" on 30th August 2024. The event was held at TATA IIIC, JECC, and witnessed enthusiastic participation from 42 third-year Mechanical Engineering students. The workshop aimed to provide an in-depth understanding of various automotive engine systems and their practical applications. The resource persons for the workshop were Dr. Cijil B. John, Associate Professor - ME, JECC, and Mr. D. Navin Sam, Assistant Professor, EEE-JECC. Both speakers brought their expertise and experience to the session, ensuring a comprehensive learning experience for the attendees. The workshop included detailed explanations and hands-on training on several key automotive engine systems, including: Starting System Ignition System Fuel Injection System Cooling System Air Conditioning System Power Transmission System Fuel Supply System Engine Exhaust System The interactive nature of the session allowed students to gain practical insights into the functioning and integration of these systems within modern automotive engineering. The hands-on activities were particularly engaging, enabling students to connect theoretical knowledge with real-world applications. The feedback from the students was overwhelmingly positive. They appreciated the practical approach and the clarity with which the topics were presented. Many highlighted the relevance of the workshop in bridging the gap between academic learning and industry practices. The workshop concluded with a vote of thanks, acknowledging the efforts of the resource persons, organizers, and participants for making the event a success. The session proved to be highly informative and beneficial, further inspiring students to explore advancements in automotive engineering.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/283"
+      },
+      {
+        "title": "Workshop on \"INTRODUCTION TO AUTOMOBILE TECHNOLOGY AND PLC\"",
+        "date": "2024-08-14",
+        "venue": "TATA-IIIC",
+        "description": "A workshop on \"Introduction to Introduction to Automobile Technology & PLC\" was organized for second-year B.Tech students of the Mechanical Engineering department at Jyothi engineering College. Dr. Cijil B John, Associate Professor, ME and Mr. Majeendran K., Trade Instructor, MRE were the resource persons for the programme. The workshop aimed to provide the students with a foundational knowledge of Programmable Logic Controllers (PLC) and their applications in the automotive industry. This was part of the department’s ongoing effort to bridge the gap between theoretical knowledge and practical industry applications. Content Covered: 1. Introduction to PLC:  Definition and significance of PLCs in modern automation.  Basic architecture and working principles of PLCs.  Common applications of PLCs in various industries, with a focus on automotive systems.  Overview of programming languages used in PLCs, such as ladder logic. 2. PLC in the Automotive Industry:  Specific examples of how PLCs are used in automobile manufacturing and operations.  Case studies on automation processes in car assembly lines.  Discussion on the future trends in PLCs and their impact on the automotive sector. The workshop was well-received by the students, who appreciated the practical insights provided by the faculty. The students found the session highly informative, especially the real- world examples of PLC applications in the automotive industry. The workshop successfully met its objectives by enhancing the students' understanding of PLCs and their significance in mechanical engineering, particularly in the automotive sector.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/282"
+      },
+      {
+        "title": "Energy conservation Day",
+        "date": "2020-12-14",
+        "venue": "Jyothi Engineering College",
+        "description": "Switching to E-Mobility.Er. Aneesh Rajendran,Energy Technologist,Energy Management Centre,Thriruvananthapuram.The session was well appreciated by the students as well as the faculty.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/152"
+      },
+      {
+        "title": "Webinar on \"Scanning Electron Microscopy and X-ray Microanalysis\"",
+        "date": "2020-06-20",
+        "venue": "Jyothi Engineering College",
+        "description": "A webinar on SEM and X-ray microanalysis was conducted on 20th June 2020 at 02:30 PM in association with (IE) India. Fr. Dr. Jose Kannampuzha (Academic Director, JECC) Presided the inaugural function and the chief guests Dr. Sunny Joseph Kalayathankal ( Principal, JECC) and Dr. Biju P.L(HOD, Dept. of Mechanical Engineering, JECC) and students from all semesters were present for the event. Dr. Biju P.L delivered the welcome address and Dr. Sunny Joseph Kalayathankal delivered the Presidential address for the function. Fr. Dr. Jose Kannampuzha explained the relevance and importance of SEM and X-ray microanalysis in the Engineering and Research area. After the official inauguration the tech talk was delivered by Dr. George Raphel (Asst. Professor, Dept. of ME). The Tech session was highly apt and relevant as evinced by the large student participation. There was a QA session at the end of the Tech talk in which participants were at liberty to clear their doubts. The session was conducted with a vote of thanks delivered by Mr. Praveen Raj, (Asst. Professor, Dept. of ME). The session was well appreciated by the students as well as the faculty.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/151"
+      },
+      {
+        "title": "World Environmental Day Celebration",
+        "date": "0000-00-00",
+        "venue": "Jyothi Engineering College",
+        "description": "",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/150"
+      },
+      {
+        "title": "Energy Conservation awareness programme",
+        "date": "0000-00-00",
+        "venue": "Jyothi Engineering College",
+        "description": "",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/149"
+      },
+      {
+        "title": "Painting/ Poster Competition, Essay Writing Competition, Quiz Competition",
+        "date": "0000-00-00",
+        "venue": "Jyothi Engineering College",
+        "description": "",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/148"
+      },
+      {
+        "title": "Energy Conservation Day",
+        "date": "0000-00-00",
+        "venue": "Jyothi Engineering College",
+        "description": "",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/147"
+      },
+      {
+        "title": "Engineer’s day Celebration",
+        "date": "0000-00-00",
+        "venue": "Jyothi Engineering College",
+        "description": "",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/146"
+      }
+    ],
+    "logo": "/assets/professional-bodies/0259798e5e44e3ae.png"
+  },
+  {
+    "source": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/professionalBodies//ICI",
+    "about": [
+      "Indian Concrete Institute was established in Chennai in the year 1982. The primary objective of ICI is to enhance interaction of Engineers about the various aspects of Civil Engineer especially in the field of Concrete Technology. The members of ICI include practicing Engineers, Researchers, and Consultants in the field of Concrete. A student chapter of ICI is functioning in Jyothi Engineering College with effect from October 2015."
+    ],
+    "mission": [
+      "The mission of the Indian Concrete Institute (ICI) at Jyothi Engineering College is to promote knowledge exchange and professional development in concrete technology. We aim to engage engineers, researchers, and consultants through seminars, workshops, and collaborative projects. By fostering innovation and best practices, we prepare students and professionals to address contemporary challenges in civil engineering, ensuring sustainable development and excellence in concrete technology."
+    ],
+    "vision": [
+      "The vision of the Indian Concrete Institute (ICI) at Jyothi Engineering College is to be a leading catalyst for advancements in concrete technology. We aspire to cultivate a community that pioneers innovative solutions, promotes sustainable practices, and sets industry standards. By fostering collaboration and continuous learning among engineers, researchers, and consultants, we aim to shape the future of civil engineering with excellence and societal impact."
+    ],
+    "team": [],
+    "events": [
+      {
+        "title": "Technical Talk Sustainable Composites for Construction",
+        "date": "2024-12-17",
+        "venue": "Jyothi Engineering College",
+        "description": "Educating stakeholders about the benefits and potential of sustainable composites is crucial for their widespread use. Trends and innovations highlight the potential of sustainable composites to transform the construction industry, making it more environmentally friendly, efficient, and resilient. As technology advances and awareness grows, the adoption of sustainable composites is expected to increase, contributing to a greener future.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/265"
+      },
+      {
+        "title": "SITE VISIT",
+        "date": "2024-07-19",
+        "venue": "Jyothi Engineering College",
+        "description": "Industrial training represents an important activity in any engineering undergraduate program that contributes to the achievement of various essential learning outcomes and program objectives. This paper reports on an attempt to make the industrial visit an integral part of Design of Concrete Structures (CET303) in the Civil Engineering course. This is achieved through identifying learning outcomes and a suitable industrial site to achieve them. For this we visited new block for Jyothi engineering college construction works. This such informative section of industrial visit students for able to gather practical information related to civil Engineering.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/264"
+      },
+      {
+        "title": "CAD competition CADMIUM",
+        "date": "2023-11-10",
+        "venue": "Jyothi Engineering College",
+        "description": "The competition conducted on November 10, 2023, at Jyothi Engineering College CADMIUM transcends the realms of traditional CAD competitions, offering a platform where participants are encouraged to unleash their creativity and push the limits of their imagination. Organized by the Department of Civil Engineering along with the Indian Concrete Institute (ICI)in collaboration with CISAT Authorized CADD Training Centre",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/263"
+      },
+      {
+        "title": "Industrial Visit",
+        "date": "2023-11-18",
+        "venue": "Root Valley International School building",
+        "description": "Industrial Visit provides a real worlds experience to those looking to explore or gain the relevant knowledge or skill required to enter into a particular career field. The needs requirement of modern society is changed day by day. In such a circumstance the industries become completed to attain vast changes. Industry requires efficient personal. This training helps to familiar with behavior, nature and present developments of the construction industry and technical aspects of private firm. There were around 24 students in our group and the visit was on 18/11/2023 at Root Valley International School building construction. We have gone through reinforcement of steel bars and concreteing activities related to construction of school building and also visted the Cheerakuzhi Old Bridge and cheerakuzhi Dam in vadakkethara,pazhambalacode,Thrissur.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/262"
+      },
+      {
+        "title": "AESTHETIC ASPECTS OF BUILDING DESIGN",
+        "date": "2023-11-07",
+        "venue": "Jyothi Engineering College",
+        "description": "The workshop conducted on November 7, 2023, at Jyothi Engineering College aimed to provide students with an in-depth understanding of the aesthetic components integral to architectural design. Organized by the Department of Civil Engineering along with Indian Concrete Institute (ICI)in collaboration with CISAT Authorized CADD Training Centre, the event intended to bridge the gap between theoretical knowledge and practical application in the field of Civil Engineering.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/261"
+      },
+      {
+        "title": "TOWARDS A SAFE ROAD CULTURE",
+        "date": "2023-03-28",
+        "venue": "Jyothi Engineering College",
+        "description": "The event was organised by Tharang Techno Fest 2023 in association with ICI & CEA, Department of Civil Engineering on 28th March, 2023 from 2:00 pm to 4:00 pm at Decennial Hall in offline mode. The session was handled by Mr. V S Sanjay Kumar, Principal Scientist, Head of the Traffic Engineering and Safety Division, at KSCSTE-NATPAC, Thiruvananthapuram. More than 100 students attended the session. The session mainly focused on road safety management and its principles.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/260"
+      },
+      {
+        "title": "A Workshop on \"Concrete mix design\"",
+        "date": "2016-02-09",
+        "venue": "Jyothi Engineering College",
+        "description": "Sri Rabish & Sri Sarath (UltraTech Cements) serving as the resource person",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/167"
+      },
+      {
+        "title": "A Technical talk on \"high strength concrete\"",
+        "date": "2019-02-02",
+        "venue": "Jyothi Engineering College",
+        "description": "Er. M.A. Joseph, Chairman, ICI Kochi Center, serving as the resource person.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/166"
+      },
+      {
+        "title": "A Technical talk on \"Leaving no one behind (world water day celebration) \"",
+        "date": "2019-03-23",
+        "venue": "Jyothi Engineering College",
+        "description": "Dr. P Gireeshan, Deputy chief engr., KWA Kochi, serving as the resource person.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/165"
+      },
+      {
+        "title": "A Technical talk on \"Building with concrete \"",
+        "date": "2020-02-12",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr. Babu Raghavan, Director at ENGCEPTTS engineering & consultancy, serving as the resource person.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/164"
+      },
+      {
+        "title": "A webinar on \"Concrete: past, present, & future \"",
+        "date": "2020-06-24",
+        "venue": "Jyothi Engineering College",
+        "description": "Er. Shyju Nair, CEO DH academy, serving as the resource person.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/163"
+      },
+      {
+        "title": "A webinar on \"BASICS OF STRUCTURAL DESIGN\"",
+        "date": "2020-10-27",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr. Sreerag Ravindran, Structural engineer, Clostre Designs, serving as the resource person.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/162"
+      },
+      {
+        "title": "A webinar on \"SPACE FOR HEALTHY LIVING\"",
+        "date": "2020-12-15",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr. Anoop K.T, Structural engineer, Agrico Designs Kerala, serving as the resource person.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/161"
+      },
+      {
+        "title": "A webinar on \"BACTERIA CONCRETE: AN INNOVATIVE APPROACH TOWARDS SUSTAINABLE FUTURE\"",
+        "date": "2021-02-08",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person : Ms. T. Soumya, an assistant professor in the department of civil engineering at the BMS College of Engineering in Bangaluru, serving as the resource person.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/160"
+      },
+      {
+        "title": "Webinar on \"THE GREEN SIDE OF PRECAST CONCRETE\"",
+        "date": "2021-02-20",
+        "venue": "Jyothi Engineering College",
+        "description": "Ms. Nandita Pal as the resource person. She is an assistant professor in the civil engineering department at the BMS College of Engineering in Bangaluru.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/159"
+      },
+      {
+        "title": "Webinar on \"Rivet\"",
+        "date": "2022-07-26",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person : Ms. Faseena Samad, Project Head, Cadd Space, Thrissur",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/158"
+      }
+    ],
+    "logo": "/assets/professional-bodies/2e4a830bb29ffc60.png"
+  },
+  {
+    "source": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/professionalBodies//IETE",
+    "about": [
+      "The Institution of Electronics and Telecommunication Engineers (IETE) is India's leading recognized professional society devoted to the advancement of Science and Technology of Electronics, Telecommunication & IT. Founded in 1953. The IETE is the National Apex Professional body of Electronics and Telecommunication, Computer Science and IT Professionals. It serves more than 1,25,000 members (including Corporate, Student, and ISF members) through various 64 Centres, spread all over India and abroad. The Institution provides leadership in Scientific and Technical areas of direct importance to the national development and economy. The government of India has recognized IETE as a Scientific and Industrial Research Organization (SIRO) and also notified as an educational Institution of national eminence. The objectives of IETE focus on advancing electro-technology. The IETE conducts and sponsors technical meetings, conferences, symposia, and exhibitions all over India, publishes technical journals, and provides continuing education as well as career advancement opportunities to its members.",
+      "The IETE focuses on the advancement of the Science and Technology of Electronics, Telecommunication, Computers, Information Technology, and related areas. Towards this end, the Institution promotes and conducts basic engineering and continuing technical education programs for human resource development."
+    ],
+    "mission": [
+      "Improving the standard of Engineering Education. Counseling the students in emerging new opportunities. Encouraging and motivating outside Classroom studies /Workshops/projects/Seminars. Focus on the overall growth in technical and professional skills in young students."
+    ],
+    "vision": [
+      "Our vision is to elevate the standard of engineering education by fostering a dynamic learning environment that encourages continuous growth and innovation. We aim to counsel students on emerging opportunities and promote hands-on learning through workshops, projects, and seminars. By focusing on enhancing technical and professional skills beyond classrooms, we prepare young engineers to excel in a rapidly evolving technological landscape."
+    ],
+    "team": [
+      {
+        "name": "Ms AMBILY FRANCIS",
+        "role": "ASSISTSANT PFORFESSOR ? ECE",
+        "image": "/assets/professional-bodies/149adfb61bddbbf9.png"
+      },
+      {
+        "name": "SANUSHA S",
+        "role": "Student coordinator ? ECE",
+        "image": "https://www.jecc.ac.in/Department/admin/uploads/professionalBodies/officeBearers/Copy_of_12314040_JEC23EC040_SANUSHA_S_(1).jpg"
+      }
+    ],
+    "events": [
+      {
+        "title": "Workshop on Software Defined Radio",
+        "date": "2025-02-27",
+        "venue": "Insight Hall",
+        "description": "The workshop on Software Defined Radio (SDR) was successfully conducted on 27th February 2025 at Jyothi Engineering College. The session was led by Dr. Arun Shaji B. K., an esteemed expert in the field of communication systems and SDR technology. The event witnessed enthusiastic participation from students, faculty members, and professionals keen on exploring advancements in wireless communication • To introduce the fundamentals of Software Defined Radio technology. • To explore the applications of SDR in modern communication systems. • To provide hands-on experience with SDR hardware and software tools",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/278"
+      },
+      {
+        "title": "Alumni Interaction Session: 'Beyond the Degree - Skills and Insights for Career Success'",
+        "date": "2025-01-08",
+        "venue": "ECE CLASS ROOM",
+        "description": "The Department of Electronics and Communication Engineering (ECE) at Jyothi Engineering College, under the professional body IETE in association with ECSA, successfully conducted an alumni interaction session on the topic 'Beyond the Degree: Skills and Insights for Career Success' on 8th January 2025. The event aimed to provide students with valuable guidance on career development, essential skills, and industry expectations beyond academic learning. • To bridge the gap between academic learning and industry requirements. • To provide insights into the skills required for career success. • To guide students on resume building, interviews, and professional networking. • To encourage students to explore various career opportunities, including higher education and entrepreneurship.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/277"
+      },
+      {
+        "title": "Electronics and Communication Engineering Students Association INAUGURATION 2024",
+        "date": "2024-09-27",
+        "venue": "Decennial hall",
+        "description": "The inauguration ceremony of the Electronics & Communication Engineering Students Association (ECSA) was held on 27th September 2024, in collaboration with the Institution of Electronics and Telecommunication Engineers (IETE). The event was inaugurated by Mr. Joe Abraham, Back End Engineer, IBM India Software Labs, who is also a proud alumnus of Jyothi Engineering College. His presence added special significance to the ceremony, as he shared insights from his professional journey and encouraged students to embrace the rapid technological advancements in the field of electronics and communication.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/248"
+      },
+      {
+        "title": "Workshop on “Vega Processor and it’s Applications”30th September and 1st October, 2024",
+        "date": "2024-09-30",
+        "venue": "CC lab Jyothi Engineering College",
+        "description": "The Department of Electronics and Communication Engineering, in collaboration with the Institution of Electronics and Telecommunication Engineers (IETE) and CDAC Trivandrum, organized a two-day hands-on workshop on the \"VEGA Processor and its Applications\" on September 30th and October 1st. The workshop attracted participants from various colleges, providing them with an opportunity to explore and understand the capabilities of the VEGA processor. Through interactive sessions and practical demonstrations, the workshop aimed to enhance the participants' knowledge of cutting-edge processor technologies and their real-world applications.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/247"
+      },
+      {
+        "title": "One-Day Workshop: Basics of Electronics and Embedded System Design",
+        "date": "2024-08-31",
+        "venue": "Decennial hall",
+        "description": "On 30th August 2024, the Department of Electronics and Communication Engineering, in collaboration with the Institution of Electronics and Telecommunication Engineers (IETE), organized a one-day workshop on \"Basics of Electronics and Embedded System Design.\" The workshop aimed to provide fourth-year ECE students with fundamental insights and practical knowledge in electronics and embedded systems, which are crucial for their academic and professional growth.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/246"
+      },
+      {
+        "title": "Emerging Trends in Microelectronics",
+        "date": "2019-05-15",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person : Dr. D Nirmal , HoD Dept. Electronics and Communication Engineering",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/176"
+      },
+      {
+        "title": "Semiconductor Band Theory And Advances In Optoelectronic Semiconductor Technology",
+        "date": "2018-09-29",
+        "venue": "Jyothi Engineering College",
+        "description": "Resouce Person : Mr. Rijo P.C., Asst. Professor, Department of ECE, JECC",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/175"
+      },
+      {
+        "title": "Advanced Technology in Embedded Systems",
+        "date": "2019-09-20",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person : Shri. SHOUKATH C (Scientist/Engineer ‘D’, NIELIT, CALICUT)",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/174"
+      },
+      {
+        "title": "Webinar on \"Design and Simulation of RF MEMS Resonator\"",
+        "date": "2020-06-27",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person : Meenakshi Sundaram, Professor, Aditya College of Engineering, AP",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/173"
+      },
+      {
+        "title": "Webinar on “Cryptocurrency: Impact on World Economy”",
+        "date": "2020-07-25",
+        "venue": "Jyothi Engineerin College",
+        "description": "Resource Person : Mr. Steven Enmakel Founder & CEO Cryptocontrol, Vezures",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/172"
+      },
+      {
+        "title": "3 days workshop on “Efficient Design & Manufacturing of Printed Circuit Boards”",
+        "date": "2020-12-15",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person : C Karunakaran Research Associate VIT Tamilnadu",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/171"
+      },
+      {
+        "title": "3 days workshop on “Basic Embedded System with Arduino”",
+        "date": "2021-01-27",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr. Suresh P, IETE Center Palakkad",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/170"
+      },
+      {
+        "title": "2 days workshop on “TINKERCAD CIRCUITS”",
+        "date": "2021-09-08",
+        "venue": "jyothi Engineering College",
+        "description": "Resource Person : Mr. Anoop Thomas& Mr.Nitheesh Kurian, Rajagiri School of Engineering &Technology Kochi",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/169"
+      },
+      {
+        "title": "Technical talk on Introduction to Cyber Security",
+        "date": "2022-11-02",
+        "venue": "Jyothi Engineering College",
+        "description": "Resource Person : Mr. Dinnu Vincent, Cybersecurity Professional Jyothi ECE Alumnus. Organized by Department of ECE",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/168"
+      }
+    ],
+    "logo": "/assets/professional-bodies/3f4382fc413ced35.png"
+  },
+  {
+    "source": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/professionalBodies/SAE-INDIA",
+    "about": [
+      "SAEINDIA (Society of Automotive Engineers) is India's leading resource for mobility technology. As an individual member driven society of mobility practitioners the ownership of SAEINDIA wrests with its members who are Individuals from the mobility community, which includes Engineers Executives from Industry, Government Officials, Academics and Students SAEINDIA is an affiliate society of SAE International registered in India as an Indian nonprofit engineering and scientific society dedicated to the advancement of mobility industry in India. The first of these trends is simultaneous engineering the integration of the roles of design engineer, manufacturing engineer, supplier, marketer, and planner. The second trend is the increased reliance of auto manufacturers on suppliers and design houses to support the design and manufacturing functions. A third factor crucial to an internationalized auto industry is standards as communication, as a basis for regulation, and as an aid to interchangeability. Global standards have become a necessity, and the responsibility for developing them falls on internationally recognized standards-writing groups and, ultimately, on the individual engineers who participate in standards work. SAEINDIA is a professional engineering society whose membership represents practically every engineering and scientific discipline. Its members combine their specialized abilities to further advance the research, development, design, manufacture and utilization of vehicles which operate on land, water, air and space. By becoming a member of SAEINDIA you become a part of a global organization whose benefits are geared specifically to the needs of the mobility engineering community. Your formal education and professional development will be enhanced through your SAEINDIA member benefits.",
+      "SAE INDIA COLLEGIATE CLUB SAE India collegiate clubs provide many benefits to their members and are assets to the engineering colleges where they are located. Collegiate clubs provide students with tangible contact with their future profession - engineering - and, in so doing, further the objectives of engineering education. The purpose of a SAE India Collegiate Club is to increase the benefits of SAE India student membership through special activities which includes affiliation with the sections. College club affairs are administered by the students themselves through the elected officers. Officers are counseled by the SAE India faculty advisor and Vice Chair Student activities. The collegiate club functions according to its Constitution and such general rules as may be outlined by the SAE India Engineering Education Board, SAE India Students Activities Committee and the SAE India Board of Directors. SAEINDIA Collegiate Club of Jyothi Engineering college was officially formed during the academic year 2015-2016. Prof.Varughese Job K. and Mr.Christy V.Vazhappilly are the faculty advisor during this period. Many expert talks, Seminars, FDP, Workshops and ADD-On Courses are conducted under this club. SAE members get, Member Status in SAE International Free subscription to one SAE International magazine Access to all on-line magazines of SAE International Free admission to meetings and networking events Free admission to SAE International conferences Discounts on registrations for major SAE India meetings and exhibits Discounts on SAE technical papers and books including the SAE Handbook Free industry visits Discount for transferring to regular membership Student members are eligible to apply for SAEINDIA and SAE International scholarship. Toptech Training Programs Indian Seminars and Conferences SAE Publicationsber Status in SAE International SAE International Home Many expert talks, FDP, Workshops and ADD-On Courses are cond"
+    ],
+    "mission": [
+      "To enhance the knowledge base of members who are mobility practitioners within India To provide to its members access to SAE International programs and services globally enabling them to practice world class standard in productivity and quality To develop technical and scientific reports and engineering standards for the benefit of mankind To provide a forum for members to informally exchange views and ideas"
+    ],
+    "vision": [
+      "To continuously enrich the knowledge base of practitioners in the mobility industry and institutions in the service of humanity."
+    ],
+    "team": [
+      {
+        "name": "Office Bearers",
+        "role": "ME",
+        "image": "/assets/professional-bodies/91cf1897e95a08d1.png"
+      },
+      {
+        "name": "Mr.Anto Zacharias",
+        "role": "Faculty Advisor ? ME",
+        "image": "/assets/professional-bodies/d18d0185d729d294.png"
+      }
+    ],
+    "events": [
+      {
+        "title": "Invited Guest Talk",
+        "date": "2024-08-24",
+        "venue": "EAB 415",
+        "description": "Gear Up Invited Guest Talk by Mr. Arjun K M Assistant Professor Jyothi Engineering College",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/237"
+      },
+      {
+        "title": "SAE AMES Inauguration & Tech Talk",
+        "date": "2024-08-21",
+        "venue": "EC Seminar hall",
+        "description": "SAE AMES Inauguration & Tech Talk by Er. Nikhil Marokey Quality manager Air Liquide",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/236"
+      },
+      {
+        "title": "Two day workshop on vertical milling machine",
+        "date": "2024-08-16",
+        "venue": "TATA IIIC",
+        "description": "Two-day hands on training workshop on vertical milling machine",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/235"
+      },
+      {
+        "title": "Motoexpo and awarness pogramme",
+        "date": "2023-11-11",
+        "venue": "",
+        "description": "Motoexpo and awarness pogramme in assoication with MVD Wadakanchery",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/234"
+      },
+      {
+        "title": "Bike rally against drug",
+        "date": "2023-10-30",
+        "venue": "",
+        "description": "A bike rally against drug is conducted in association with Cheruthuruthy Police",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/233"
+      },
+      {
+        "title": "SAE AMES Inauguration & Tech Talk",
+        "date": "2023-10-30",
+        "venue": "Auditorium",
+        "description": "Resource person :Er. Lakshmi Narayan K MD of metal industries, Shornur",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/232"
+      },
+      {
+        "title": "NDLI talk on “Dynamic Analysis of Mechanical Structures”",
+        "date": "2022-05-24",
+        "venue": "Jyothi Engineering College",
+        "description": "Dr. Biju CV Professor, JECC",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/210"
+      },
+      {
+        "title": "One day training on Nondestructive testing",
+        "date": "2021-11-12",
+        "venue": "Jyothi Engineering College",
+        "description": "SAE India Collegiate club,JECC & Decibel NDE/NDT inspections & Training Institute",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/209"
+      },
+      {
+        "title": "Webinar on computational fluid dynamics an overview and a case study in internal ballistics",
+        "date": "2021-07-01",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr. Lippin Pauly Research scholar Politecnico Di Torino,Italy",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/208"
+      },
+      {
+        "title": "FDP on Recent trends in product development",
+        "date": "2020-10-08",
+        "venue": "Jyothi Engineering College",
+        "description": "SAE India Collegiate club,JECC & Kyeesha Research and Educational Trust ,Bangalore",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/207"
+      },
+      {
+        "title": "Webinar on Biomimicry an innovative tool inspired from nature",
+        "date": "2020-07-09",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr.C.Karunakaran, Project Staff-ADRB, VIT,Vellore",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/206"
+      },
+      {
+        "title": "Webinar on Solar Photovoltaic System",
+        "date": "2020-06-26",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr.Rajath Sasidharan, Sr.Project Engineer, Powergreen ME, Doha, Qatar",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/205"
+      },
+      {
+        "title": "Webinar on Resonance free vibrations",
+        "date": "2020-06-23",
+        "venue": "Jyothi Engineering College",
+        "description": "Dr. Biju CV Associate Professor Jyothi Engineering College Thrissur",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/204"
+      },
+      {
+        "title": "One Day Harley Davison Workshop",
+        "date": "2020-03-06",
+        "venue": "Jyothi Engineering College",
+        "description": "Industrus Tech",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/203"
+      },
+      {
+        "title": "One Day workshop on IC Engines",
+        "date": "2019-11-02",
+        "venue": "Jyothi Engineering College",
+        "description": "",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/202"
+      },
+      {
+        "title": "Expert Talk on Fuel Cell – The Future",
+        "date": "2019-10-04",
+        "venue": "Jyothi Engineering College",
+        "description": "Dr.K.K.Ramachandran, Associate Professor, Department of Mechanical Engineering, GEC, Thrissur",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/201"
+      },
+      {
+        "title": "SAE INDIA Inauguration",
+        "date": "2019-10-04",
+        "venue": "Jyothi Engineering College",
+        "description": "Dr.K.K.Ramachandran, Associate Professor, Department of Mechanical Engineering, GEC, Thrissur",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/200"
+      },
+      {
+        "title": "Latest trends in Automobiles",
+        "date": "2019-03-27",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr. VENUGOPALAN K TECHNICAL TRAINING OFFICER, ASHOK LEYLAND",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/199"
+      },
+      {
+        "title": "Interactive session with a Entrepreneur",
+        "date": "2019-02-27",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr. VarunMenonNallore Manger, Mentrode",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/198"
+      },
+      {
+        "title": "Expert Talk on Heat transfer in satellite launch vehicles",
+        "date": "2018-10-27",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr. R Harikrishanan Head, Theraml Design Division VSSC",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/197"
+      },
+      {
+        "title": "SAE /AMES INDIA Inauguration",
+        "date": "2018-10-27",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr. R Harikrishanan Head, Theraml Design Division VSSC",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/196"
+      },
+      {
+        "title": "Auto Quiz for students",
+        "date": "2018-08-12",
+        "venue": "Jyothi Engineering College",
+        "description": "",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/195"
+      },
+      {
+        "title": "Workshop on Non Destructive Testing",
+        "date": "2017-11-10",
+        "venue": "Jyothi Engineering College",
+        "description": "United NDT training & Inspection centre, Kochi",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/194"
+      },
+      {
+        "title": "Expert Talk on Aerospace Engineering and Job Opportunities",
+        "date": "2017-11-04",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr. M. Radhakrishnan Menon Founder & CEO Global Aerosports",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/193"
+      },
+      {
+        "title": "SAE INDIA Inaguration",
+        "date": "2017-11-04",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr. M. Radhakrishnan Menon Founder & CEO Global Aerosports",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/192"
+      },
+      {
+        "title": "Workshop on Autodeskfusion 360",
+        "date": "2017-08-26",
+        "venue": "Jyothi Engineering College",
+        "description": "Cad Centre Thrissur",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/191"
+      },
+      {
+        "title": "Technical Magazine (AMES & SAEINDIA)",
+        "date": "2017-03-15",
+        "venue": "Jyothi Engineering College",
+        "description": "Volume 4",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/190"
+      },
+      {
+        "title": "FDP on Reverse Engineering (ISTE Mechanical Chapter & SAEINDIA)",
+        "date": "2017-03-31",
+        "venue": "Jyothi Engineering College",
+        "description": "Dr. R Ramakrishnan, VIT University, Vellore Mr.Joseph V. A Technical Head, Kyeesha Techno Solutions Mr.Shiju George Founder, Kyeesha Techno Solutions Mr.Omkar Upadhyay Director, Cimtrix Systems (P) Ltd, Bangalore Mr.Nijesh Nandan CAD Engineer, CADD Centre Thrissur",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/189"
+      },
+      {
+        "title": "Alumni Talk on Job opportunities in MEP & HVAC (AMES & SAEINDIA)",
+        "date": "2017-03-02",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr. Geo P John MEP & HVAC Expert",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/188"
+      },
+      {
+        "title": "Technical Magazine (AMES & SAEINDIA)",
+        "date": "2016-05-21",
+        "venue": "Jyothi Engineering College",
+        "description": "Volume 3",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/187"
+      },
+      {
+        "title": "AGORA 16’: A 48 HOUR HACKATHON Topic: Geriatric Care & Management (AMES & SAEINDIA & EDC)",
+        "date": "2016-09-23",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr.Sudheer Mohan Director - Wipro Technologies Mr.Nirmal George Co-Founder Build next",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/186"
+      },
+      {
+        "title": "Expert Talk on Technology (AMES & SAEINDIA)",
+        "date": "2016-09-24",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr.Sudheer Mohan Director - Wipro Technologies",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/185"
+      },
+      {
+        "title": "AMES & SAEINDIA Inauguration (AMES & SAEINDIA)",
+        "date": "2016-09-24",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr.Sudheer Mohan Director - Wipro Technologies",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/184"
+      },
+      {
+        "title": "Technical Magazine (AMES & SAEINDIA)",
+        "date": "2016-03-22",
+        "venue": "Jyothi Engineering College",
+        "description": "Volume 2",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/183"
+      },
+      {
+        "title": "Technical Magazine (AMES & SAEINDIA)",
+        "date": "2015-06-10",
+        "venue": "Jyothi Engineering College",
+        "description": "Volume 1",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/182"
+      },
+      {
+        "title": "ADD ON COURSE - Sheet Metal Design Using SOLIDWORKS (AMES & SAEINDIA)",
+        "date": "2016-03-16",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr.Lippin Pauly Assistant Professor/ME, Jyothi Engineering College Mr.Christy V.Vazhappilly Assistant Professor/ME, Jyothi Engineering College ADD ON COURSE- Total Number of Students: 26",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/181"
+      },
+      {
+        "title": "Expert Talk on Application of FEM in Biomedical Engineering (AMES & SAEINDIA)",
+        "date": "2016-03-11",
+        "venue": "Jyothi Engineering College",
+        "description": "Mr. C Karunakaran, Lead Instructor, MAHA Industrial Skill Development Centre, Vellore, Tamil Nadu.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/180"
+      },
+      {
+        "title": "Expert Talk on Vidya Science of happiness (AMES & SAEINDIA)",
+        "date": "2016-02-26",
+        "venue": "Jyothi Engineering College",
+        "description": "Dr. S. Karunanidhi Scientist ‘G’ and Director, Control Systems Laboratory, Research Centre Imarat (RCI), DRDO,Hyderabad.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/179"
+      },
+      {
+        "title": "Expert Talk on Mechatronic Systems (AMES & SAEINDIA)",
+        "date": "2017-01-22",
+        "venue": "Jyothi Engineering College",
+        "description": "Dr. S. Karunanidhi Scientist ‘G’ and Director, Control Systems Laboratory, Research Centre Imarat (RCI), DRDO,Hyderabad.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/178"
+      },
+      {
+        "title": "SAEINDIA Collegiate club inauguration (AMES & SAEINDIA)",
+        "date": "2016-01-22",
+        "venue": "Jyothi Engineering College",
+        "description": "Dr. S. Karunanidhi Scientist ‘G’ and Director, Control Systems Laboratory, Research Centre Imarat (RCI), DRDO,Hyderabad.",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/177"
+      }
+    ],
+    "logo": "/assets/professional-bodies/ec65de916b1bf0e5.png",
+    "contact": "saejyothi@jecc.ac.in"
+  },
+  {
+    "source": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/professionalBodies/IPA-CE",
+    "about": [
+      "The IPA student chapter started in the college to create awareness about Plumbing Engineering amongst young Engineering graduates. The association takes initiative in promoting and opting Plumbing related projects among students. Expert talks and quiz programmes related to plumbing engineering are also conducting to improve the knowledge of students in the concerned field.",
+      "Student Chapter Coordinator: Ms. Jeffy Johny, Assistant Professor in Civil Engineering"
+    ],
+    "mission": [
+      "The mission of the IPA Student Chapter is to create opportunities for students to deepen their understanding of Plumbing Engineering through practical experiences and expert-led learning. By organizing workshops, technical talks, and interactive sessions, the chapter encourages students to enhance their knowledge, develop problem-solving skills, and stay updated with emerging trends. It also motivates students to participate in plumbing-related projects and competitions, promoting innovation and hands-on learning.",
+      "Furthermore, the chapter is dedicated to fostering a collaborative and inclusive environment that nurtures creativity and knowledge-sharing. Special emphasis is placed on promoting sustainable practices and raising awareness about water management, sanitation, and efficient plumbing systems. With the guidance of experienced faculty and industry professionals, students are empowered to apply their skills for the betterment of society and the environment."
+    ],
+    "vision": [
+      "The IPA Student Chapter envisions creating a dynamic platform for young engineering graduates to explore and excel in the field of Plumbing Engineering. By fostering awareness and curiosity, the chapter aims to bridge the gap between theoretical knowledge and practical applications. Through active participation in various initiatives, students will gain valuable insights into sustainable plumbing solutions, water conservation practices, and innovative engineering approaches.",
+      "With a commitment to promoting lifelong learning, the chapter strives to inspire future engineers to become leaders and innovators in the plumbing sector. By collaborating with industry experts, academic professionals, and peers, students will develop a comprehensive understanding of the challenges and advancements in the field. Ultimately, the vision is to contribute to a sustainable future through responsible engineering practices and technological advancements."
+    ],
+    "team": [
+      {
+        "name": "JEFFY JOHNY",
+        "role": "Assistant Professor ? CE",
+        "image": "/assets/professional-bodies/0be6bc3116e5758b.png"
+      }
+    ],
+    "events": [
+      {
+        "title": "IPA Quiz",
+        "date": "2024-04-04",
+        "venue": "Jyothi Engineering College, Cheruthuruthy",
+        "description": "",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/299"
+      },
+      {
+        "title": "IPA Quiz",
+        "date": "2024-04-04",
+        "venue": "Jyothi Engineering College, Cheruthuruthy",
+        "description": "IPA Quiz",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/298"
+      },
+      {
+        "title": "IPA Quiz",
+        "date": "2024-04-04",
+        "venue": "Jyothi Engineering College, Cheruthuruthy",
+        "description": "IPA Quiz",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/297"
+      },
+      {
+        "title": "IPA Quiz",
+        "date": "2024-03-19",
+        "venue": "Jyothi Engineering College, Cheruthuruthy",
+        "description": "IPA Quiz",
+        "href": "https://www.jecc.ac.in/Department/ProfessionalBodiesController/activity_details/296"
+      }
+    ],
+    "logo": "/assets/professional-bodies/e5c015b48ba5dbcb.png"
+  }
+]

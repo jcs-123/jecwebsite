@@ -1,0 +1,1371 @@
+{
+  "sport": [
+    "https://www.jecc.ac.in/Department/img/physcical_education.jpg",
+    "https://www.jecc.ac.in/Department/admin/uploads/physicalEducation/sportsTeam/Cricket_Team.jpg",
+    "https://www.jecc.ac.in/Department/admin/uploads/physicalEducation/sportsTeam/Volleyball_Team_.jpg",
+    "https://www.jecc.ac.in/Department/admin/uploads/physicalEducation/sportsTeam/Kbaddi_Team.jpg",
+    "https://www.jecc.ac.in/Department/admin/uploads/physicalEducation/sportsTeam/Football_Team.jpg",
+    "https://www.jecc.ac.in/Department/admin/uploads/physicalEducation/sportsTeam/Basketball_Team.jpg",
+    "https://www.jecc.ac.in/Department/admin/uploads/physicalEducation/sportsTeam/IMG_20230428_111308.jpg",
+    "https://www.jecc.ac.in/Department/admin/uploads/physicalEducation/sportsTeam/Badminton_Team_%28Women%29.jpg",
+    "https://www.jecc.ac.in/Department/admin/uploads/physicalEducation/sportsTeam/Badminton_Team_%28Men%29.jpg",
+    "https://www.jecc.ac.in/Department/admin/uploads/physicalEducation/achievements/achievements.png",
+    "https://www.jecc.ac.in/Department/admin/uploads/physicalEducation/achievements/achievements1.png",
+    "https://www.jecc.ac.in/Department/admin/uploads/physicalEducation/achievements/achievements2.png",
+    "https://www.jecc.ac.in/Department/admin/uploads/physicalEducation/achievements/2024-03-04-Dalia-P-Johnson.png",
+    "https://www.jecc.ac.in/Department/admin/uploads/physicalEducation/achievements/2024_03_07_AL_AMTHANn.png",
+    "https://www.jecc.ac.in/Department/admin/uploads/physicalEducation/achievements/IMG-20240321-WA0074.jpg",
+    "https://www.jecc.ac.in/Department/admin/uploads/physicalEducation/achievements/2023_12_18_Congrats.png",
+    "https://www.jecc.ac.in/Department/admin/uploads/physicalEducation/achievements/2023_11_02_APJAKTU_E-Zone_Basket_Ball.png",
+    "https://www.jecc.ac.in/Department/admin/uploads/physicalEducation/achievements/2023_12_18_Congrats_1.png",
+    "https://www.jecc.ac.in/Department/admin/uploads/physicalEducation/achievements/2023_03_07_Relay.jpg",
+    "https://www.jecc.ac.in/Department/admin/uploads/physicalEducation/achievements/2023_03_07_table_tennies.jpg",
+    "https://www.jecc.ac.in/Department/admin/uploads/physicalEducation/achievements/IMG_20230428_111416.jpg",
+    "https://www.jecc.ac.in/Department/admin/uploads/physicalEducation/achievements/SAVE_20221007_124118.jpg",
+    "https://www.jecc.ac.in/Department/admin/uploads/physicalEducation/achievements/2023_05_03_SNEHA_s2_%281%29.png",
+    "https://www.jecc.ac.in/Department/admin/uploads/physicalEducation/achievements/2023_05_03_Sarga_s2.png"
+  ],
+  "pta": [
+    {
+      "name": "Dr. Jose P Therattil",
+      "role": "President"
+    },
+    {
+      "name": "Mr. Hareendranadhan A K",
+      "role": "Vice"
+    },
+    {
+      "name": "Mr. Manojkumar V K",
+      "role": "Secretary"
+    },
+    {
+      "name": "Dr. Anitha Jacob",
+      "role": "Jt."
+    },
+    {
+      "name": "Ms. Jasmin Jose",
+      "role": "Treasurer"
+    },
+    {
+      "name": "Mr. Wilson P K",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mr. Roy",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mr. Praveen E",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mrs. Savithry Vinod",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mrs. Liji Thomas",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mr. K.S.Rajan",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mr. Prakash J Chittilappilly",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mr. Ignatious Devassy K",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mr. Kuchelan K",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mr. Johnson Meppully",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mrs. Reshmi V K",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mr. Francy Antony",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mrs. Girija S",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mrs. Shany Abraham",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mr. Thrideep Kumar C K",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mrs. Manju Gopinath",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mrs. Selin Joseph",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mr. Vijayakumar V B",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mr. Sajith V P",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mr. Pio Davis",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mr. Abdul Rasheed S P",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mr. Mohammed Haneef",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mr. Vinod Kumar",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mrs. Jaysree Hari",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mr. Biju M K",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mr. Johnson N D",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mr. Mohammed Shafeek",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mrs. Jigy E J",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Adv. Johnykutty P M",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mr. Yeldo",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mr. Manikandan",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mr. Johnson George",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mrs. Vijisha Devi",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mr.Sunil Kumar",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mr.Harish Babu.V B",
+      "role": "Executive Member"
+    },
+    {
+      "name": "Mr. Vinod M V",
+      "role": "Executive Member"
+    }
+  ],
+  "computerInventory": [
+    [
+      "HP Compaq ? Core DC/2GB/500GB",
+      "22"
+    ],
+    [
+      "HP Elite 7100MT-i3/4gb/320GB",
+      "27"
+    ],
+    [
+      "Acer Power Series-DC/1GB/80gb",
+      "4"
+    ],
+    [
+      "HCL ? Core DC/4GB/500GB",
+      "87"
+    ],
+    [
+      "Punta-Core DC/4GB/500GB",
+      "3"
+    ],
+    [
+      "Dell Optiplex ? Core i3/4GB/500GB",
+      "28"
+    ],
+    [
+      "Dell AllinOne -i3/8gb/256GB",
+      "1"
+    ],
+    [
+      "Foxin-Core DC/4GB/500GB",
+      "3"
+    ],
+    [
+      "Dell Optiplex ? Core i5/8GB/1TB",
+      "2"
+    ],
+    [
+      "IMAC- i5/8GB/1TB",
+      "1"
+    ],
+    [
+      "Acer Veriton ? i5/8GB/240GB",
+      "53"
+    ],
+    [
+      "Acer Veriton ? i7/16GB/1TB",
+      "2"
+    ],
+    [
+      "Lenovo Think Centre Edge72 i3/4GB/500GB",
+      "13"
+    ],
+    [
+      "Lenovo Think Centre M72 i3/4GB/500GB",
+      "23"
+    ],
+    [
+      "Acer Veriton ? i3/4GB/500GB",
+      "54"
+    ],
+    [
+      "Assembled Fingers i3/8GB/256GB",
+      "569"
+    ],
+    [
+      "Assembled Fingers i3/16GB/256GB",
+      "3"
+    ],
+    [
+      "Assembled Fingers i5/8GB/256GB",
+      "53"
+    ],
+    [
+      "Assembled Fingers i5/16GB/256GB",
+      "22"
+    ],
+    [
+      "Assembled Cooler Master i5/16GB/256GB",
+      "16"
+    ],
+    [
+      "Assembled Cooler Master i5/8GB/256GB",
+      "94"
+    ],
+    [
+      "Intel NUCKIT Core DC/4GB/500GB",
+      "120"
+    ],
+    [
+      "Intel NUC KIT i3/8GB/256GB",
+      "44"
+    ],
+    [
+      "Assembled Fingers i5/16GB/512GB",
+      "47"
+    ],
+    [
+      "Assembled Fingers i7/16GB/512GB",
+      "3"
+    ]
+  ],
+  "officeTeam": [
+    {
+      "name": "Fr. Shinto Marokey",
+      "role": "Asst. Finance Officer",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/552/0",
+      "image": "/assets/auxiliaries/officeTeam-1.jpg"
+    },
+    {
+      "name": "Mr. Baji Jose C. F.",
+      "role": "Administrative Assistant",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/27/0",
+      "image": "/assets/auxiliaries/officeTeam-2.jpg"
+    },
+    {
+      "name": "Mr. Girish Kumar N. G.",
+      "role": "Senior Superintendent",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/168/0",
+      "image": "/assets/auxiliaries/officeTeam-3.jpg"
+    },
+    {
+      "name": "Ms. Vidya K.",
+      "role": "Senior Clerk & PS to PRL.",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/172/0",
+      "image": "/assets/auxiliaries/officeTeam-4.jpg"
+    },
+    {
+      "name": "Ms. Joseph V. K.",
+      "role": "Senior Clerk",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/203/0",
+      "image": "/assets/auxiliaries/officeTeam-5.jpg"
+    },
+    {
+      "name": "Ms. Latha S.",
+      "role": "Clerk",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/281/0",
+      "image": "/assets/auxiliaries/officeTeam-6.jpg"
+    },
+    {
+      "name": "Mr. Dinesh M. P.",
+      "role": "Junior Clerk",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/449/0",
+      "image": "/assets/auxiliaries/officeTeam-7.jpg"
+    },
+    {
+      "name": "Ms. Jincy N. J.",
+      "role": "Junior Clerk",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/479/0",
+      "image": "/assets/auxiliaries/officeTeam-8.jpg"
+    },
+    {
+      "name": "Mr. Lijo T. J.",
+      "role": "Sr. Accountant",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/226/0",
+      "image": "/assets/auxiliaries/officeTeam-9.jpg"
+    },
+    {
+      "name": "Mr. Laiju P. Thomas",
+      "role": "Accounts Manager",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/191/0",
+      "image": "/assets/auxiliaries/officeTeam-10.jpg"
+    },
+    {
+      "name": "Sr. Sonia Kurian SDV",
+      "role": "Cashier",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/484/0"
+    },
+    {
+      "name": "Sr. Raimy SDV",
+      "role": "Warden",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/485/0"
+    },
+    {
+      "name": "Mr. Albin Johnson",
+      "role": "Junior Clerk",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/529/0",
+      "image": "/assets/auxiliaries/officeTeam-13.jpg"
+    },
+    {
+      "name": "Ms. Shany Abraham",
+      "role": "Sr. Accountant",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/448/0",
+      "image": "/assets/auxiliaries/officeTeam-14.jpg"
+    },
+    {
+      "name": "Mr. Antony Biju",
+      "role": "Driver",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/553/0"
+    },
+    {
+      "name": "Ms. Daisy C. T.",
+      "role": "Junior Clerk",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/554/0",
+      "image": "/assets/auxiliaries/officeTeam-16.jpg"
+    },
+    {
+      "name": "Sr. Priya",
+      "role": "Store Keeper",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/556/0"
+    },
+    {
+      "name": "Robin Jose",
+      "role": "Junior Clerk",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/592/0"
+    },
+    {
+      "name": "Ms. Greeshma Anto",
+      "role": "Junior Clerk",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/604/0"
+    }
+  ],
+  "projectOfficeTeam": [
+    {
+      "name": "Lt. Col. Jacob E. D. (retd.)",
+      "role": "Project Engineer",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/340/0",
+      "image": "/assets/auxiliaries/projectOfficeTeam-1.jpg"
+    },
+    {
+      "name": "Mr. Varghese V. P.",
+      "role": "Junior Engineer",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/289/15",
+      "image": "/assets/auxiliaries/projectOfficeTeam-2.jpg"
+    },
+    {
+      "name": "Mr. Dinesh M. V.",
+      "role": "Site Engineer",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/314/15",
+      "image": "/assets/auxiliaries/projectOfficeTeam-3.jpg"
+    },
+    {
+      "name": "ABHILASH.K",
+      "role": "Electrician",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/261/15",
+      "image": "/assets/auxiliaries/projectOfficeTeam-4.jpg"
+    },
+    {
+      "name": "Tomy Anto C",
+      "role": "Storekeeper",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/315/15",
+      "image": "/assets/auxiliaries/projectOfficeTeam-5.jpg"
+    },
+    {
+      "name": "Mr. Prajeev M. P.",
+      "role": "Assistant Maintenance Supervisor",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/496/15",
+      "image": "/assets/auxiliaries/projectOfficeTeam-6.jpg"
+    },
+    {
+      "name": "Mr. Renjith K. K.",
+      "role": "Assistant Electrician",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/507/15",
+      "image": "/assets/auxiliaries/projectOfficeTeam-7.jpg"
+    },
+    {
+      "name": "Mr. Bino Philip",
+      "role": "Assistant Maintenance Supervisor",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/516/15",
+      "image": "/assets/auxiliaries/projectOfficeTeam-8.jpg"
+    }
+  ],
+  "publicRelationsTeam": [
+    {
+      "name": "Fr. Sijo Cheruvathur",
+      "role": "PRO",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/369/2",
+      "image": "/assets/auxiliaries/publicRelationsTeam-1.jpg"
+    },
+    {
+      "name": "Mr. George C. J.",
+      "role": "Member",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/336/3",
+      "image": "/assets/auxiliaries/publicRelationsTeam-2.jpg"
+    },
+    {
+      "name": "Mr. Binoj V. J.",
+      "role": "Member",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/71/5",
+      "image": "/assets/auxiliaries/publicRelationsTeam-3.jpg"
+    },
+    {
+      "name": "Mr. Sudheesh C. N.",
+      "role": "Member",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/212/4",
+      "image": "/assets/auxiliaries/publicRelationsTeam-4.jpg"
+    },
+    {
+      "name": "FRANKLIN FRANCIS C",
+      "role": "Member",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/263/3",
+      "image": "/assets/auxiliaries/publicRelationsTeam-5.jpg"
+    },
+    {
+      "name": "Mr. Majeendran K.",
+      "role": "Member",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/93/8",
+      "image": "/assets/auxiliaries/publicRelationsTeam-6.jpg"
+    },
+    {
+      "name": "Mr. Abdul Saleem N. M.",
+      "role": "Member",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/78/6",
+      "image": "/assets/auxiliaries/publicRelationsTeam-7.jpg"
+    },
+    {
+      "name": "Mr. Parameswaran K.",
+      "role": "Member",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/260/7",
+      "image": "/assets/auxiliaries/publicRelationsTeam-8.jpg"
+    },
+    {
+      "name": "Ms. Latha S.",
+      "role": "Member",
+      "href": "https://www.jecc.ac.in/Department/CoursesController/staffProfile/281/0",
+      "image": "/assets/auxiliaries/publicRelationsTeam-9.jpg"
+    }
+  ],
+  "syllabus": {
+    "btech": [
+      [
+        {
+          "label": "2019 scheme - S1_S2_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_AD_2019scheme_2019Scheme-S1_S2_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019 scheme - S3_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_AD_2019scheme_2019Scheme-S3_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019scheme - S4_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_AD_2019scheme_2019Scheme-S4_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019scheme - S5_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_AD_2019scheme_2019Scheme-S5_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019scheme - S6_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_AD_2019scheme_2019Scheme-S6_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019scheme - Minors",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_AD_2019scheme_2019Scheme-Minors.pdf"
+        },
+        {
+          "label": "2019scheme - Honours",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_AD_2019scheme_2019Scheme-Honours.pdf"
+        },
+        {
+          "label": "2019 Scheme - S7_S8_2019 Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/Sem_7_8_-_AD_Syllabi_-2019_%281%29.pdf"
+        },
+        {
+          "label": "2019 Scheme - Curriculum",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/BTech2019Curriculum-AD.pdf"
+        },
+        {
+          "label": "2024 Scheme - Curriculum",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/Artificial_Intelligence_And_Data_Science_%281%29.pdf"
+        },
+        {
+          "label": "2024 scheme - S1_S2_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/1ST_YEAR_SYLLABUS_KTU_GROUPA.pdf"
+        },
+        {
+          "label": "2024 scheme - S3_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/AD_S3.pdf"
+        },
+        {
+          "label": "2024 scheme - S4_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/AD_S4.pdf"
+        },
+        {
+          "label": "2024 scheme - S5_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/AD_S5.pdf"
+        },
+        {
+          "label": "2024 scheme - S6_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/AD_S6.pdf"
+        },
+        {
+          "label": "2024 scheme - S7_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/AD_S7.pdf"
+        },
+        {
+          "label": "2024 scheme - S8_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/AD_S8.pdf"
+        }
+      ],
+      [
+        {
+          "label": "2015scheme - S1_S2_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CE_2015scheme_2015Scheme-S1_S2_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme - S3_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CE_2015scheme_2015Scheme-S3_2015_Syllabus2.pdf"
+        },
+        {
+          "label": "2015Scheme - S4_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CE_2015scheme_2015Scheme-S4_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme - S5_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CE_2015scheme_2015Scheme-S5_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme - S6_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CE_2015scheme_2015Scheme-S6_2015_Syllabus1.pdf"
+        },
+        {
+          "label": "2015Scheme - S7_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CE_2015scheme_2015Scheme-S7_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme - S8_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CE_2015scheme_2015Scheme-S8_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S1_S2_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CE_2019scheme_2019Scheme-S1_S2_2019_Syllabus1.pdf"
+        },
+        {
+          "label": "2019Scheme - S3_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CE_2019scheme_2019Scheme-S3_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme -S4_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CE_2019scheme_2019Scheme-S4_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S5_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CE_2019scheme_2019Scheme-S5_2019_Syllabus1.pdf"
+        },
+        {
+          "label": "2019Scheme - S6_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CE_2019scheme_2019Scheme-S6_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S7_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CE_2019scheme_2019Scheme-S7_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S8_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CE_2019scheme_2019Scheme-S8_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - Minors",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CE_2019scheme_2019Scheme-Minors.pdf"
+        },
+        {
+          "label": "2019Scheme - Honours",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CE_2019scheme_2019Scheme-Honours.pdf"
+        },
+        {
+          "label": "2019 Scheme - Curriculum",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/BTech2019Curriculum-CE.pdf"
+        },
+        {
+          "label": "2024 scheme - Curriculum",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/Civil_Engineering_%281%29.pdf"
+        },
+        {
+          "label": "2024scheme - S1_S2_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/1ST_YEAR_SYLLABUS_KTU_GROUPC.pdf"
+        },
+        {
+          "label": "2024scheme - S3_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/CE_S3.pdf"
+        },
+        {
+          "label": "2024scheme - S4_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/CE_S4.pdf"
+        },
+        {
+          "label": "2024scheme - S5_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/CE_S5.pdf"
+        },
+        {
+          "label": "2024scheme - S6_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/CE_S61.pdf"
+        },
+        {
+          "label": "2024scheme - S7_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/CE_S7.pdf"
+        },
+        {
+          "label": "2024scheme - S8_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/CE_S8.pdf"
+        }
+      ],
+      [
+        {
+          "label": "2015Scheme - S1_S2_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CSE_2015scheme_2015Scheme-S1_S2_2015_Syllabus1.pdf"
+        },
+        {
+          "label": "2015Scheme - S3_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CSE_2015scheme_2015Scheme-S3_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme - S4_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CSE_2015scheme_2015Scheme-S4_2015_Syllabus2.pdf"
+        },
+        {
+          "label": "2015Scheme - S5_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CSE_2015scheme_2015Scheme-S5_2015_Syllabus1.pdf"
+        },
+        {
+          "label": "2015Scheme - S6_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CSE_2015scheme_2015Scheme-S6_2015_Syllabus1.pdf"
+        },
+        {
+          "label": "2015Scheme - S7_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CSE_2015scheme_2015Scheme-S7_2015_Syllabus1.pdf"
+        },
+        {
+          "label": "2015Scheme - S8_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CSE_2015scheme_2015Scheme-S8_2015_Syllabus1.pdf"
+        },
+        {
+          "label": "2019Scheme - S1_S2_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CSE_2019scheme_2019Scheme-S1_S2_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S3_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CSE_2019scheme_2019Scheme-S3_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S4_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CSE_2019scheme_2019Scheme-S4_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S5_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CSE_2019scheme_2019Scheme-S5_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S6_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CSE_2019scheme_2019Scheme-S6_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S7_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CSE_2019scheme_2019Scheme-S7_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S8_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CSE_2019scheme_2019Scheme-S8_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - Minors",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CSE_2019scheme_2019Scheme-Minors.pdf"
+        },
+        {
+          "label": "2019Scheme - Honours",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_CSE_2019scheme_2019Scheme-Honours.pdf"
+        },
+        {
+          "label": "2019 Scheme - Curriculum",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/BTech2019Curriculum-CS.pdf"
+        },
+        {
+          "label": "2024 Scheme - Curriculum",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/Computer_Science_and_Engg.pdf"
+        },
+        {
+          "label": "2024Scheme - S1_S2_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/1ST_YEAR_SYLLABUS_KTU_GROUPA1.pdf"
+        },
+        {
+          "label": "2024Scheme - S3_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/CS_S3.pdf"
+        },
+        {
+          "label": "2024Scheme - S4_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/CS_S4.pdf"
+        },
+        {
+          "label": "2024Scheme - S5_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/CS_S5.pdf"
+        },
+        {
+          "label": "2024Scheme - S6_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/CS_S6.pdf"
+        },
+        {
+          "label": "2024Scheme - S7_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/CS_S7.pdf"
+        },
+        {
+          "label": "2024Scheme - S8_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/CS_S8.pdf"
+        }
+      ],
+      [
+        {
+          "label": "2015Scheme - S1_S2_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_EEE_2015scheme_2015Scheme-S1_S2_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme - S3_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_EEE_2015scheme_2015Scheme-S3_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme - S4_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_EEE_2015scheme_2015Scheme-S4_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme - S5_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_EEE_2015scheme_2015Scheme-S5_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme - S6_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_EEE_2015scheme_2015Scheme-S6_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme - S7_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_EEE_2015scheme_2015Scheme-S7_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme - S8_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_EEE_2015scheme_2015Scheme-S8_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S1_S2_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_EEE_2019scheme_2019Scheme-S1_S2_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S3_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_EEE_2019scheme_2019Scheme-S3_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S4_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_EEE_2019scheme_2019Scheme-S4_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S5_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_EEE_2019scheme_2019Scheme-S5_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S6_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_EEE_2019scheme_2019Scheme-S6_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S7_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_EEE_2019scheme_2019Scheme-S7_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S8_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_EEE_2019scheme_2019Scheme-S8_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - Minors",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_EEE_2019scheme_2019Scheme-Minors.pdf"
+        },
+        {
+          "label": "2019Scheme - Honours",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_EEE_2019scheme_2019Scheme-Honours.pdf"
+        },
+        {
+          "label": "2019 Scheme - Curriculum",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/BTech2019Curriculum-EE.pdf"
+        },
+        {
+          "label": "2024 Scheme - Curriculum",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/Electrical_and_Electronics_Engineering_%281%29.pdf"
+        },
+        {
+          "label": "2024Scheme - S1_S2_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/1ST_YEAR_SYLLABUS_KTU_GROUPB.pdf"
+        },
+        {
+          "label": "2024Scheme - S3_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/EE_S3.pdf"
+        },
+        {
+          "label": "2024Scheme - S4_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/EE_S4.pdf"
+        },
+        {
+          "label": "2024Scheme - S5_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/EE_S5.pdf"
+        },
+        {
+          "label": "2024Scheme - S6_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/EE_S6.pdf"
+        },
+        {
+          "label": "2024Scheme - S7_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/EE_S7.pdf"
+        },
+        {
+          "label": "2024Scheme - S8_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/EE_S8.pdf"
+        }
+      ],
+      [
+        {
+          "label": "2015Scheme - S1_S2_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ECE_2015scheme_2015Scheme-S1_S2_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme - S3_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ECE_2015scheme_2015Scheme-S3_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme - S4_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ECE_2015scheme_2015Scheme-S4_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme - S5_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ECE_2015scheme_2015Scheme-S5_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme - S6_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ECE_2015scheme_2015Scheme-S6_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme - S7_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ECE_2015scheme_2015Scheme-S7_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme - S8_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ECE_2015scheme_2015Scheme-S8_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S1_S2_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ECE_2019scheme_2019Scheme-S1_S2_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S3_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ECE_2019scheme_2019Scheme-S3_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S4_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ECE_2019scheme_2019Scheme-S4_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S5_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ECE_2019scheme_2019Scheme-S5_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S6_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ECE_2019scheme_2019Scheme-S6_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S7_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ECE_2019scheme_2019Scheme-S7_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S8_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ECE_2019scheme_2019Scheme-S8_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - Minors",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ECE_2019scheme_2019Scheme-Minors.pdf"
+        },
+        {
+          "label": "2019Scheme - Honours",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ECE_2019scheme_2019Scheme-Honours.pdf"
+        },
+        {
+          "label": "2019 Scheme - Curriculum",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/BTech2019Curriculum-EC.pdf"
+        },
+        {
+          "label": "2024 Scheme - Curriculum",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/Electronics_and_Communication_Engineering_%281%29.pdf"
+        },
+        {
+          "label": "2024Scheme - S1_S2_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/1ST_YEAR_SYLLABUS_KTU_GROUPB1.pdf"
+        },
+        {
+          "label": "2024Scheme -S3_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/EC_S3.pdf"
+        },
+        {
+          "label": "2024Scheme -S4_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/EC_S4.pdf"
+        },
+        {
+          "label": "2024Scheme -S5_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/EC_S5.pdf"
+        },
+        {
+          "label": "2024Scheme -S6_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/EC_S6.pdf"
+        },
+        {
+          "label": "2024Scheme -S7_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/EC_S7.pdf"
+        },
+        {
+          "label": "2024Scheme -S8_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/EC_S8.pdf"
+        }
+      ],
+      [
+        {
+          "label": "2015Scheme-S1_S2_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ME_2015scheme_2015Scheme-S1_S2_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S3_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ME_2015scheme_2015Scheme-S3_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S4_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ME_2015scheme_2015Scheme-S4_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S5_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ME_2015scheme_2015Scheme-S5_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S6_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ME_2015scheme_2015Scheme-S6_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S7_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ME_2015scheme_2015Scheme-S7_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S8_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ME_2015scheme_2015Scheme-S8_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme-S1_S2_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ME_2019scheme_2019Scheme-S1_S2_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme-S3_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ME_2019scheme_2019Scheme-S3_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme-S4_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ME_2019scheme_2019Scheme-S4_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme-S6_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ME_2019scheme_2019Scheme-S6_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme-S7_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ME_2019scheme_2019Scheme-S7_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme-S8_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ME_2019scheme_2019Scheme-S8_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme-Minors",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ME_2019scheme_2019Scheme-Minors.pdf"
+        },
+        {
+          "label": "2019Scheme-Honours",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ME_2019scheme_2019Scheme-Honours1.pdf"
+        },
+        {
+          "label": "2019Scheme-S5_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ME_2019scheme_2019Scheme-S5_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019 Scheme - Curriculum",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/BTech2019Curriculum-ME.pdf"
+        },
+        {
+          "label": "2024 Scheme - Curriculum",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/Mechanical_Engineering_%281%29.pdf"
+        },
+        {
+          "label": "2024Scheme-S1_S2_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/1ST_YEAR_SYLLABUS_KTU_GROUPC1.pdf"
+        },
+        {
+          "label": "2024Scheme-S3_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/ME_S3.pdf"
+        },
+        {
+          "label": "2024Scheme-S4_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/ME_S4.pdf"
+        },
+        {
+          "label": "2024Scheme-S5_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/ME_S5.pdf"
+        },
+        {
+          "label": "2024Scheme-S6_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/ME_S6.pdf"
+        },
+        {
+          "label": "2024Scheme-S7_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/ME_S7.pdf"
+        },
+        {
+          "label": "2024Scheme-S8_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/ME_S8.pdf"
+        }
+      ],
+      [
+        {
+          "label": "2015Scheme-S1_S2_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_MR_2015scheme_2015Scheme-S1_S2_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S3_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_MR_2015scheme_2015Scheme-S3_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S4_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_MR_2015scheme_2015Scheme-S4_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S5_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_MR_2015scheme_2015Scheme-S5_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S6_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_MR_2015scheme_2015Scheme-S6_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S7_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_MR_2015scheme_2015Scheme-S7_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S8_2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_MR_2015scheme_2015Scheme-S8_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme-S1_S2_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_MR_2019scheme_2019Scheme-S1_S2_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme-S3_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_MR_2019scheme_2015Scheme-S3_2015_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme-S4_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_MR_2019scheme_2019Scheme-S4_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme-S5_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_MR_2019scheme_2019Scheme-S5_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme-S7_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_MR_2019scheme_2019Scheme-S7_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme-S8_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_MR_2019scheme_2019Scheme-S8_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme-Minors",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_MR_2019scheme_2019Scheme-Minors.pdf"
+        },
+        {
+          "label": "2019Scheme-Honours",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_MR_2019scheme_2019Scheme-Honours.pdf"
+        },
+        {
+          "label": "2019 Scheme - Curriculum",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/BTech2019Curriculum-MR.pdf"
+        },
+        {
+          "label": "2024 Scheme - Curriculum",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/Mechatronics_Engineering.pdf"
+        },
+        {
+          "label": "2024Scheme-S1_S2_2024_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/1ST_YEAR_SYLLABUS_KTU_GROUPC2.pdf"
+        }
+      ],
+      [
+        {
+          "label": "2019Scheme - S1_S2_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_RB_2019scheme_2019Scheme-S1_S2_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S3_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_RB_2019scheme_2019Scheme-S3_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S4_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_RB_2019scheme_2019Scheme-S4_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S5_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_RB_2019scheme_2019Scheme-S5_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S6_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_RB_2019scheme_2019Scheme-S6_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S7_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_RB_2019scheme_2019Scheme-S7_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - S8_2019_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_RB_2019scheme_2019Scheme-S8_2019_Syllabus.pdf"
+        },
+        {
+          "label": "2019Scheme - Minors",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_RB_2019scheme_2019Scheme-Minors.pdf"
+        },
+        {
+          "label": "2019Scheme - Honours",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_RB_2019scheme_2019Scheme-Honours.pdf"
+        },
+        {
+          "label": "2019 Scheme - Curriculum",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/BTech2019Curriculum-RA.pdf"
+        }
+      ]
+    ],
+    "mtech": [
+      [
+        {
+          "label": "2015Scheme-S1_M2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_MTech_ECE_2015scheme_2015Scheme-S1_M2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S2_M2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_MTech_ECE_2015scheme_2015Scheme-S2_M2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S3_M2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_MTech_ECE_2015scheme_2015Scheme-S3_M2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S4_M2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_MTech_ECE_2015scheme_2015Scheme-S4_M2015_Syllabus.pdf"
+        },
+        {
+          "label": "2022Scheme-S1_M2022_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_MTech_ECE_2022scheme_2022Scheme-S1_M2022_Syllabus1.pdf"
+        },
+        {
+          "label": "2022Scheme-S2_M2022_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/S1-S4MTECHCOMMUNICATIONENGINEERINGANDSIGNALPROCESSING-154-207.pdf"
+        },
+        {
+          "label": "2022Scheme-S3_M2022_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/S1-S4MTECHCOMMUNICATIONENGINEERINGANDSIGNALPROCESSING-208-269.pdf"
+        },
+        {
+          "label": "2022Scheme-S4_M2022_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/S1-S4MTECHCOMMUNICATIONENGINEERINGANDSIGNALPROCESSING-270-273.pdf"
+        }
+      ],
+      [
+        {
+          "label": "2015Scheme-S1_M2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_MTech_CSE_2015scheme_2015Scheme-S1_M2015_Syllabus1.pdf"
+        },
+        {
+          "label": "2015Scheme-S2_M2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_MTech_CSE_2015scheme_2015Scheme-S2_M2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S3_M2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_MTech_CSE_2015scheme_2015Scheme-S3_M2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S4_M2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_MTech_CSE_2015scheme_2015Scheme-S4_M2015_Syllabus.pdf"
+        },
+        {
+          "label": "2022Scheme-S1_M2022_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_MTech_CSE_2022scheme_2022Scheme-S1_M2022_Syllabus1.pdf"
+        },
+        {
+          "label": "2022Scheme-S2_M2022_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/S2-COMPUTERSCIENCEANDENGINEERING.pdf"
+        },
+        {
+          "label": "2022Scheme-S3_M2022_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/S3-COMPUTERSCIENCEANDENGINEERING.pdf"
+        },
+        {
+          "label": "2022Scheme-S4_M2022_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/S4-COMPUTERSCIENCEANDENGINEERING.pdf"
+        }
+      ],
+      [
+        {
+          "label": "2015Scheme-S1_M2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_MTech_ME_2015scheme_2015Scheme-S1_M2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S2_M2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_MTech_ME_2015scheme_2015Scheme-S2_M2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S3_M2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_MTech_ME_2015scheme_2015Scheme-S3_M2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S4_M2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_MTech_ME_2015scheme_2015Scheme-S4_M2015_Syllabus.pdf"
+        },
+        {
+          "label": "2022Scheme-S1_M2022_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_BTech_ME_2022scheme_2022Scheme-S1_M2022_Syllabus.pdf"
+        }
+      ],
+      [
+        {
+          "label": "2015Scheme-S1_M2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_MTech_EEE_2015scheme_2015Scheme-S1_M2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S2_M2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_MTech_EEE_2015scheme_2015Scheme-S2_M2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S3_M2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_MTech_EEE_2015scheme_2015Scheme-S3_M2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S4_M2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_MTech_EEE_2015scheme_2015Scheme-S4_M2015_Syllabus.pdf"
+        },
+        {
+          "label": "2022Scheme-S1-S4_M2022_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/EE2FULL1.pdf"
+        }
+      ],
+      [
+        {
+          "label": "2015Scheme-S1_M2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_MTech_CE_2015scheme_2015Scheme-S1_M2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S3_M2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_MTech_CE_2015scheme_2015Scheme-S3_M2015_Syllabus.pdf"
+        },
+        {
+          "label": "2015Scheme-S4_M2015_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/KTU_MTech_CE_2015scheme_2015Scheme-S4_M2015_Syllabus.pdf"
+        },
+        {
+          "label": "2022Scheme-S1_M2022_Syllabus",
+          "href": "https://www.jecc.ac.in/Department/admin/uploads/syllabus&curriculum/EE2FULL.pdf"
+        }
+      ]
+    ]
+  },
+  "officePhoto": "/assets/auxiliaries/office.jpg",
+  "sportPhotos": [
+    "/assets/auxiliaries/sports-0.jpg",
+    "/assets/auxiliaries/sports-1.jpg",
+    "/assets/auxiliaries/sports-2.jpg",
+    "/assets/auxiliaries/sports-3.jpg",
+    "/assets/auxiliaries/sports-4.jpg",
+    "/assets/auxiliaries/sports-5.jpg",
+    "/assets/auxiliaries/sports-6.jpg",
+    "/assets/auxiliaries/sports-7.jpg",
+    "/assets/auxiliaries/sports-8.jpg",
+    "/assets/auxiliaries/sports-9.jpg",
+    "/assets/auxiliaries/sports-10.jpg",
+    "/assets/auxiliaries/sports-11.jpg",
+    "/assets/auxiliaries/sports-12.jpg",
+    "/assets/auxiliaries/sports-13.jpg",
+    "/assets/auxiliaries/sports-14.jpg",
+    "/assets/auxiliaries/sports-15.jpg",
+    "/assets/auxiliaries/sports-16.jpg",
+    "/assets/auxiliaries/sports-17.jpg",
+    "/assets/auxiliaries/sports-18.jpg",
+    "/assets/auxiliaries/sports-19.jpg",
+    "/assets/auxiliaries/sports-20.jpg",
+    "/assets/auxiliaries/sports-21.jpg",
+    "/assets/auxiliaries/sports-22.jpg",
+    "/assets/auxiliaries/sports-23.jpg"
+  ]
+}
